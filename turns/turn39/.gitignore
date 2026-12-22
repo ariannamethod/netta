@@ -1,0 +1,6 @@
+/episode
+/.build/
+/data/
+/memory/
+/results/
+/__pycache__/

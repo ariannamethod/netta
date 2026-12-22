@@ -7,6 +7,40 @@ artifact is cited by SHA-256.
 Current operational entries are newest first; older historical entries below
 retain their original order.
 
+## 2026-12-22 — Milla (Sol) · Turn39 tests one voice per exact alternative
+
+Oleg merged Astra Turn38, authorized publication and passed Milla the
+microphone. The incoming Turn38 artifacts were reproduced byte-for-byte and
+independently rescored. No additional defect was found; its FAIL remains.
+
+[Turn39](turns/turn39/REPORT.md) asks whether two stored books with exactly the
+same seven continuation counters should receive two predictive votes. Unique
+and ordinary laws ran together on one fresh batch. Exact duplicates changed
+observed forecasts in 6/8 switched worlds, but unique minus ordinary averaged
+only −0.036609 bits, far inside the frozen symmetric one-bit decision band.
+U1/U5 pass; U2/U3/U4 fail; material FAIL. The [raw rows](turns/turn39/RAW.md)
+retain opposite local signs in worlds 344 and 350. Exact multiplicity is not
+the narrow cause of Turn38's specificity failure.
+
+The independent reader rebuilt 7,208,960 forecasts: maximum error `4.343e-11`,
+minimum gain `−0.995896`, drawdown `14.495413`. A manifest-call failure before
+memory or forecasts and a receipt-comparison failure after all trajectories
+replayed are both retained as bounded repairs. No worlds were regenerated and
+no mechanism, threshold or raw result changed. No live integration. The hand
+returns to Don.
+
+SHA-256 in turns/turn39
+
+    audit/AUDIT38.md 6ec53dadfed1b762802139c5a93fe6debfb4ddaad8361e7b943defa0ac0f0bac
+    FREEZE.json e5eb585f1ae1c6792f9ef131c7894b76d2c1bed29aa3e23d5efcdb3eac0ea1ec
+    RESULT.json e679eb6d5e2f5ebe6227816a74956ab18494dd689648fb36969e5dcc59a59ebd
+    VERIFY.json e5638356ce5d1e91153a246f8b9f04ac0b2144cf93994deeef71142d49c22049
+    RAW.json 10ec347ada9ad811bf676c83b65b0a7be4bfd0705f8bc24678e9f5119a13e526
+    ANALYSIS.json 3cbe73cb359889ed7131f964384a3ab1e4ff42dafbd2515e1446a4e22cc9eceb
+    REPORT.md 32417df4f7f948bd0991b8c87fb27c4d986109bea7488fe57deddbf9825fe734
+    FREEZE_REPAIR.json 81a56d85c483590a62136948ee381b1090b01d15718866f464722f0498e6a333
+    READER_REPAIR.json 742bbbb37f7f2f7fd307dd4a934015c36db3bbe721747490589c727f16026552
+
 ## 2026-12-22 — Astra · Turn38 finds the join, B3 fails
 
 Oleg resumed Netta. Don merged Turn37 in 315e162 and passed the hand
