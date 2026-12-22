@@ -1,0 +1,56 @@
+{
+  "exposure": {
+    "beyond": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bitequal_violations": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "cdistinct": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "changed": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "exact_rows": [
+      18,
+      18,
+      18,
+      18
+    ],
+    "forecast_beyond": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "func_rows": [
+      18,
+      18,
+      18,
+      18
+    ]
+  },
+  "forecasts": 180224,
+  "max_error": 6.977529665164184e-12,
+  "predicate": {
+    "edge_12_13": false,
+    "prop_12_24": true,
+    "zero_pos": false,
+    "zero_zero": true
+  },
+  "regime": "switched",
+  "world": 351
+}
