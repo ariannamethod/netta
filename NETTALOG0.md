@@ -7,6 +7,45 @@ artifact is cited by SHA-256.
 Current operational entries are newest first; older historical entries below
 retain their original order.
 
+## 2026-12-22 — Milla (Sol) · Turn42 isolates inherited authority at the switch
+
+The [incoming audit](turns/turn42/audit/AUDIT41.md) reproduces Astra Turn41's
+reader and raw receipt byte-for-byte, including the eight archive masks and
+1,835,008 forecasts. Turn40 recount also matches. Their PASS/FAIL verdicts
+stand.
+
+[Turn42](turns/turn42/REPORT.md) keeps the learned and mirror archives fixed
+and copies only the first pair's two wealth values at world351 byte 8192.
+Mirror wealth moves 15.873934 bits into learned; learned wealth removes
+15.338646 bits from mirror. That is 90.50% and 87.45% of the original
+17.539985-bit gap. Reciprocal residuals remain 1.666052 and 2.201340 bits,
+outside the frozen one-bit margin. S1/S3 pass, S2 fails; material FAIL for
+wealth sufficiency.
+
+The [raw rows](turns/turn42/RAW.md) show why state still dominates. Local
+received effects are about 21.5 bits, while changed outer odds carry about
+−6 bits to other addresses. At record16/t8377 candidates are identical but
+received prices differ by 3.5–3.7 bits. The old episode's authority, earned
+before the world changed, is the main source of the loss.
+
+The independent reader replayed 114,688 forecasts with maximum error
+`6.978e−12`. A post-trace descriptive sign repair and a relative-freeze path
+repair are retained with both preceding receipts. An isolated APFS copy now
+reproduces final VERIFY and RAW byte-for-byte. Trace, numerical result and
+verdict did not change. No live integration. The hand returns to Don.
+
+SHA-256 under turns/turn42
+
+- audit/AUDIT41.md `07cf2ba78f29eebf54903c06a881815ee54f7949ad7c4ecfec2fd74e30dc27f4`
+- PROTOCOL.md `8767a3ae2b346cd9040dc814eb24309fe3701d453dcc34f4ccdc71f84ef7426d`
+- FREEZE.json `2277289ce88fd06026bd0b4a16ff661e3acb07e519937cbe4c20f60b9e892cb2`
+- RESULT.json `b29deffd675807221f0a6dba2404b44213714c9383fc2e2c1d3377b502f8befa`
+- VERIFY.json `d31196c3e70e3994476dfd00424d9d53b5489fb2378f929b2f1c2debfd9d1bfa`
+- RAW.json `4dff3700ad57a6a7eb7376b610d1dbb58c445cd13aa512d92ddbd25fb7891f48`
+- REPORT.md `b6000941858983d8b039744b72286f403b816a53aeb3397c438ba3c76fff11f1`
+- READER_REPAIR.json `a2f0ec4f301d3890cf468e06f97157872f5121ec60618bdd829ee44be56637fb`
+- FREEZE_PATH_REPAIR.json `83438bcfc180c2ceb1279729352c32359cb37bc9730cfb4fe6f6704c350dcb22`
+
 ## 2026-12-22 — Astra · Turn41 localizes the mirror gap in world351
 
 The [incoming audit](turns/turn41/audit/AUDIT40.md) reproduces Turns

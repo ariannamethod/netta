@@ -1,0 +1,12 @@
+{
+  "boundary": "after the sealed trace and all trajectories were verified; before final reporting",
+  "defect": "the reciprocal mirror candidate decomposition used mirror-minus-hybrid while its received decomposition used hybrid-minus-mirror",
+  "new_verify_sha256": "6dfb18efd2dda60bd51c747d9d113bd7ba8cc077eccb7b374dc9aac4c7996ee8",
+  "old_freeze_sha256": "55e6936e149c54eb9a2dd9ce8719babc2ec48610c6e7fdcbef7ed67be217b40b",
+  "old_raw_sha256": "d0cbdf8fb242a674ebb5f6740de4302e5256bac67c585fd046b98a87e5ff80c3",
+  "old_result_sha256": "a1b66313458915700b8f40940a600cd699544402bda25630ec67abd0b88878a1",
+  "old_verify_receipt_sha256": "77bc5ef3060b2909e2e7cd7a6293c1e1ebde52bfa594823f55c7dcc4e50812cc",
+  "old_verify_source_sha256": "b34916169b2431bfb7e6f5267ec7df871092fbfc18187a77f5fec0d5efef666c",
+  "repair": "use mirror baseline received price minus reciprocal-hybrid received price, matching the frozen transferred direction",
+  "result_or_gate_changed": false
+}
