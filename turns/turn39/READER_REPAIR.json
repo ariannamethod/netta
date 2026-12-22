@@ -1,0 +1,9 @@
+{
+  "boundary": "after all trajectories replayed; before the independent receipt was written",
+  "defect": "aggregate JSON floats were compared for literal equality although the frozen numerical contract is 1e-7",
+  "new_verify_sha256": "69102988f9feeb2efca950e604cf692fa3921d5e3504e1c173b30542545e137c",
+  "old_freeze_sha256": "46efc4585ecb1a83b09fe479ff37887d9ad60c6daad828954b4d1d51aa946398",
+  "old_verify_sha256": "5be0ab4004cd4dbf8f570b9ecfacb5ba4d398f9bd856e50e4e6672d1d7764572",
+  "repair": "compare the same aggregate structure with the protocol's 1e-7 numerical tolerance",
+  "results_changed": false
+}

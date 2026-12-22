@@ -1,0 +1,32 @@
+{
+  "exposure": {
+    "active": [
+      3,
+      28,
+      3,
+      3
+    ],
+    "any_changed": [
+      3,
+      28,
+      3,
+      3
+    ],
+    "changed": [
+      2,
+      20,
+      2,
+      2
+    ],
+    "duplicate_rows": [
+      24,
+      60,
+      24,
+      24
+    ]
+  },
+  "forecasts": 180224,
+  "max_error": 3.865352482534945e-12,
+  "regime": "switched",
+  "world": 339
+}
