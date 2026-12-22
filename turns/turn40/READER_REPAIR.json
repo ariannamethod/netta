@@ -1,0 +1,11 @@
+{
+  "boundary": "after all trajectories replayed in the first reader attempt; before any receipt existed",
+  "defect": "forecast_beyond implication compared writer quote to the 50-digit reader at a hand-picked 1e-12; legitimate 1.05e-12 reader-writer drift at t=12412 straddled it while the C flag (bitwise on its own vectors) said 0",
+  "new_freeze_sha256": "34b422608172231a40ba3e094443a49c2f9b539838172fcf31aeca8f000dedf0",
+  "new_verify_sha256": "3dcbcab2f681c1c77f9f23209d50e02fff6333d7999809e014c0296ca0f81e77",
+  "old_freeze_sha256": "a76bef74bf70bcfd3f0b4c8b22d6d79b1791a1e76f48480fb9ad6361ee552f72",
+  "old_verify_sha256": "f408770d47eca38d90b79512eab9e7e690d74f7e76697db47045f5b88f433a9b",
+  "repair": "compare against the frozen numerical contract 1e-7",
+  "results_changed": false,
+  "worlds_regenerated": false
+}
