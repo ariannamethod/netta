@@ -1,0 +1,14 @@
+{
+  "boundary": "after the sealed trace and result; before publication and isolated-copy replay",
+  "defect": "Turn42 own-file freeze keys were absolute, causing an isolated reader copy to validate the original worktree instead of itself",
+  "new_experiment_sha256": "233571a9a351d9f0aa711e3bdfe7209ed98c646d903bbe758cdcb6b1f206ffc3",
+  "new_verify_sha256": "b067dd053b64bebadd28086f6a651471872dd42d76727adbbc74edbf972e87f2",
+  "old_experiment_sha256": "c69622ad37f7a20ea4948e088e71e46fd93518d88ed7f1b026a0c8355578e4b0",
+  "old_freeze_sha256": "9554cccfdaad3bd34cafe8731ac0cc44fe59af53c535db8964d9f899f348f437",
+  "old_raw_sha256": "4dff3700ad57a6a7eb7376b610d1dbb58c445cd13aa512d92ddbd25fb7891f48",
+  "old_result_sha256": "cb65b9a64c81d3e0acc96009f3b925f9f549c902f10e70d5a2df384fc668f741",
+  "old_verify_receipt_sha256": "b38cc1d31d986344d6b771196d0768aebb7d01ab836a42a38ccdfad4e3d42c46",
+  "old_verify_source_sha256": "6dfb18efd2dda60bd51c747d9d113bd7ba8cc077eccb7b374dc9aac4c7996ee8",
+  "repair": "store own-file keys relative to the Turn42 directory and resolve them against each executing copy",
+  "result_or_gate_changed": false
+}
