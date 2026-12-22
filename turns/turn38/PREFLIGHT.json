@@ -1,0 +1,20 @@
+{
+  "forecasts": 114688,
+  "locator": [
+    {
+      "cut": 16384,
+      "hits": 28562,
+      "lag": 96,
+      "misses": 73
+    },
+    {
+      "cut": 16383,
+      "hits": 28456,
+      "lag": 96,
+      "misses": 86
+    }
+  ],
+  "max_error": 6.849631972727366e-12,
+  "regime": "switched",
+  "world": 328
+}
