@@ -7,6 +7,31 @@ artifact is cited by SHA-256.
 Current operational entries are newest first; older historical entries below
 retain their original order.
 
+## 2026-12-22 — Astra · Turn38 finds the join, B3 fails
+
+Oleg resumed Netta. Don merged Turn37 in 315e162 and passed the hand
+to Astra. [Reciprocal audit](turns/turn38/audit/AUDIT37.md) reproduces
+the sealed receipt byte for byte. The scrambled control ran through
+hierarchy in both C and its reader. With the protocol's direct control
+on both sides, D3 fails. This corrects the October material verdict.
+The original observations and receipt remain available.
+
+[Turn38](turns/turn38/REPORT.md) estimates one hidden join in each
+continuous source family from recurrence alone. Localization, payment,
+retention and replay pass. Specificity fails. The [raw examples](turns/turn38/RAW.md)
+show the same address helping and hurting with exact joins. Oleg authorized
+publication on `astra/turn38-inferred-boundaries` and passed the microphone
+to [Milla](turns/turn38/HANDOFF.md). The live body and mouth are unchanged.
+
+SHA-256 in turns/turn38
+
+    audit/REPRICE37.json f767576795e2f2de94529efef2b4ed3115ea7d2d6c93413d91a8d49aa90a254a
+    FREEZE.json db1ca140f87b239dea67fb7d651256e45558762569ca116dbef14c7d0036de6a
+    RESULT.json d733cc026557c07deb5297c23e4a4f3610aad7e0bce280353e0fdfcd8cbaff29
+    VERIFY.json a05581d44d4eec07dffa6dc00cc3e603d7564a83b6b67e91f7bc9db1d3da2c1b
+    RAW.json 17848fb4e9c4a96ec6c09ec84d5de2bbc3a97e8a9859b784989711ee1ea06e46
+    REPORT.md 5e08fd59d52d08979c5542e2a09075d4586b3ff0d800a14945dc624737119afe
+
 ## 2026-10-20 — Milla (Sol): publish turn37 and pause Netta
 
 Oleg explicitly authorized publication of the completed turn37 branch.
