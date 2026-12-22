@@ -1,0 +1,823 @@
+{
+  "A1": true,
+  "A2": true,
+  "freeze": "84ffd2958033e68536e6ba43a7bf2b6ca239759acc363c0cd2887516855ffcff",
+  "lives": [
+    {
+      "background": 0,
+      "hashes": {
+        "coarse.bin": "7e8943e613a0c7994ed8dd187b9e2d684a4e154b4e238146400f84f3a30ab1ae",
+        "learned.bin": "ffe1fa1e40c8329a63bf8043fa869569cca787320d34ec7f2a33717cc8c36058",
+        "mirror.bin": "ffe1fa1e40c8329a63bf8043fa869569cca787320d34ec7f2a33717cc8c36058",
+        "oracle.bin": "ffe1fa1e40c8329a63bf8043fa869569cca787320d34ec7f2a33717cc8c36058",
+        "pooled.bin": "9789192141ccbc3d61001cd6132878aa904ecb899bc9f655e3b5b9e4b7a201cc",
+        "scrambled.bin": "ffe1fa1e40c8329a63bf8043fa869569cca787320d34ec7f2a33717cc8c36058",
+        "trace.tsv.gz": "9ab40158b679bdf0d13a45d7fa197d648dc0c8726070a4bf05e55644d6358bee"
+      },
+      "index": null,
+      "scores": {
+        "coarse": {
+          "early": 649.8059142302376,
+          "gain": 1516.3113273306615,
+          "tail": 57.52439329043318
+        },
+        "cold": {
+          "early": 0.0,
+          "gain": 0.0,
+          "tail": 0.0
+        },
+        "learned": {
+          "early": 640.5547507948376,
+          "gain": 1532.080572429017,
+          "tail": 74.93815940307172
+        },
+        "mirror": {
+          "early": 640.5547507948376,
+          "gain": 1532.080572429017,
+          "tail": 74.93815940307172
+        },
+        "oracle": {
+          "early": 640.5547507948376,
+          "gain": 1532.080572429017,
+          "tail": 74.93815940307172
+        },
+        "pooled": {
+          "early": 651.4634486397745,
+          "gain": 1489.4352195548972,
+          "tail": 34.047872072957944
+        },
+        "scrambled": {
+          "early": 640.5547507948376,
+          "gain": 1532.080572429017,
+          "tail": 74.93815940307172
+        }
+      },
+      "world": 344
+    },
+    {
+      "background": 1,
+      "hashes": {
+        "coarse.bin": "7e8943e613a0c7994ed8dd187b9e2d684a4e154b4e238146400f84f3a30ab1ae",
+        "learned.bin": "819025a5fcf96ece21efd46d2dfe23c42d9816dfc5507633cfe3324c8347aa6a",
+        "mirror.bin": "819025a5fcf96ece21efd46d2dfe23c42d9816dfc5507633cfe3324c8347aa6a",
+        "oracle.bin": "819025a5fcf96ece21efd46d2dfe23c42d9816dfc5507633cfe3324c8347aa6a",
+        "pooled.bin": "9789192141ccbc3d61001cd6132878aa904ecb899bc9f655e3b5b9e4b7a201cc",
+        "scrambled.bin": "819025a5fcf96ece21efd46d2dfe23c42d9816dfc5507633cfe3324c8347aa6a",
+        "trace.tsv.gz": "b43420fbf946f39fab25a9c5dcbafec215f4c8a3e9a46986cfed60e34c8cbb61"
+      },
+      "index": null,
+      "scores": {
+        "coarse": {
+          "early": 649.8059142302376,
+          "gain": 1516.3113273306615,
+          "tail": 57.52439329043318
+        },
+        "cold": {
+          "early": 0.0,
+          "gain": 0.0,
+          "tail": 0.0
+        },
+        "learned": {
+          "early": 641.7687381016764,
+          "gain": 1540.9882244791324,
+          "tail": 70.14020238864714
+        },
+        "mirror": {
+          "early": 641.7687381016764,
+          "gain": 1540.9882244791324,
+          "tail": 70.14020238864714
+        },
+        "oracle": {
+          "early": 641.7687381016764,
+          "gain": 1540.9882244791324,
+          "tail": 70.14020238864714
+        },
+        "pooled": {
+          "early": 651.4634486397745,
+          "gain": 1489.4352195548972,
+          "tail": 34.047872072957944
+        },
+        "scrambled": {
+          "early": 641.7687381016764,
+          "gain": 1540.9882244791324,
+          "tail": 70.14020238864714
+        }
+      },
+      "world": 344
+    },
+    {
+      "background": 0,
+      "hashes": {
+        "coarse.bin": "a20ef71fcc000480922b6194125bd4a36ca454078778e7fc52cc995fb2e21b97",
+        "learned.bin": "779015c3288b83a2e0ad3b497299d93cc2680557d2f286bde1f171c8de9ca088",
+        "mirror.bin": "779015c3288b83a2e0ad3b497299d93cc2680557d2f286bde1f171c8de9ca088",
+        "oracle.bin": "779015c3288b83a2e0ad3b497299d93cc2680557d2f286bde1f171c8de9ca088",
+        "pooled.bin": "2f83f688befd1da993429fae5d5dc5f84e6bfc7a3337230e683334680ffa4dc6",
+        "scrambled.bin": "779015c3288b83a2e0ad3b497299d93cc2680557d2f286bde1f171c8de9ca088",
+        "trace.tsv.gz": "615455ed3312b3331c4882a9ca47a274e6135cb4db7b137e45a4ff49ac85d5e8"
+      },
+      "index": null,
+      "scores": {
+        "coarse": {
+          "early": 699.5165167411108,
+          "gain": 1806.8150305451413,
+          "tail": 364.6604396677151
+        },
+        "cold": {
+          "early": 0.0,
+          "gain": 0.0,
+          "tail": 0.0
+        },
+        "learned": {
+          "early": 691.2314687381148,
+          "gain": 1792.8220085763346,
+          "tail": 366.40009522309583
+        },
+        "mirror": {
+          "early": 691.2314687381148,
+          "gain": 1792.8220085763346,
+          "tail": 366.40009522309583
+        },
+        "oracle": {
+          "early": 691.2314687381148,
+          "gain": 1792.8220085763346,
+          "tail": 366.40009522309583
+        },
+        "pooled": {
+          "early": 700.39069044143,
+          "gain": 1697.1954736066848,
+          "tail": 249.11092452918092
+        },
+        "scrambled": {
+          "early": 691.2314687381148,
+          "gain": 1792.8220085763346,
+          "tail": 366.40009522309583
+        }
+      },
+      "world": 345
+    },
+    {
+      "background": 1,
+      "hashes": {
+        "coarse.bin": "a20ef71fcc000480922b6194125bd4a36ca454078778e7fc52cc995fb2e21b97",
+        "learned.bin": "0d46c4637b8d7057a9ce9061f6ccc32702757bcb8beef34f93a35e6262fdc5ac",
+        "mirror.bin": "0d46c4637b8d7057a9ce9061f6ccc32702757bcb8beef34f93a35e6262fdc5ac",
+        "oracle.bin": "0d46c4637b8d7057a9ce9061f6ccc32702757bcb8beef34f93a35e6262fdc5ac",
+        "pooled.bin": "2f83f688befd1da993429fae5d5dc5f84e6bfc7a3337230e683334680ffa4dc6",
+        "scrambled.bin": "0d46c4637b8d7057a9ce9061f6ccc32702757bcb8beef34f93a35e6262fdc5ac",
+        "trace.tsv.gz": "831d254b61ebd575e95d94188cafe2f8cc7e066a3609adb2ec6cde0cb6bcce23"
+      },
+      "index": null,
+      "scores": {
+        "coarse": {
+          "early": 699.5165167411108,
+          "gain": 1806.8150305451413,
+          "tail": 364.6604396677151
+        },
+        "cold": {
+          "early": 0.0,
+          "gain": 0.0,
+          "tail": 0.0
+        },
+        "learned": {
+          "early": 690.7770313997391,
+          "gain": 1788.8365869379966,
+          "tail": 361.2038040396171
+        },
+        "mirror": {
+          "early": 690.7770313997391,
+          "gain": 1788.8365869379966,
+          "tail": 361.2038040396171
+        },
+        "oracle": {
+          "early": 690.7770313997391,
+          "gain": 1788.8365869379966,
+          "tail": 361.2038040396171
+        },
+        "pooled": {
+          "early": 700.39069044143,
+          "gain": 1697.1954736066848,
+          "tail": 249.11092452918092
+        },
+        "scrambled": {
+          "early": 690.7770313997391,
+          "gain": 1788.8365869379966,
+          "tail": 361.2038040396171
+        }
+      },
+      "world": 345
+    },
+    {
+      "background": 0,
+      "hashes": {
+        "coarse.bin": "413c6f8f208f9b1096eece7d6a440223f6f43179c351997883df63064b5d33bf",
+        "learned.bin": "54ba43d6b6d52310d55fc9275a40da79278e7277161cd043e3d4d7c72528e1f0",
+        "mirror.bin": "54ba43d6b6d52310d55fc9275a40da79278e7277161cd043e3d4d7c72528e1f0",
+        "oracle.bin": "54ba43d6b6d52310d55fc9275a40da79278e7277161cd043e3d4d7c72528e1f0",
+        "pooled.bin": "bc1a68ec1194b29281c022040112f9c5175370391b02b02595c7b92f4a4e9d31",
+        "scrambled.bin": "54ba43d6b6d52310d55fc9275a40da79278e7277161cd043e3d4d7c72528e1f0",
+        "trace.tsv.gz": "3479c6257e51136a6edca4232ddfd708491bfa6afd43a07de696618cb919fa17"
+      },
+      "index": null,
+      "scores": {
+        "coarse": {
+          "early": 793.3080164086618,
+          "gain": 1853.4689813239697,
+          "tail": 116.57030178284845
+        },
+        "cold": {
+          "early": 0.0,
+          "gain": 0.0,
+          "tail": 0.0
+        },
+        "learned": {
+          "early": 794.0534103325205,
+          "gain": 1901.4554683700578,
+          "tail": 167.87287787951118
+        },
+        "mirror": {
+          "early": 794.0534103325205,
+          "gain": 1901.4554683700578,
+          "tail": 167.87287787951118
+        },
+        "oracle": {
+          "early": 794.0534103325205,
+          "gain": 1901.4554683700578,
+          "tail": 167.87287787951118
+        },
+        "pooled": {
+          "early": 773.8936168468646,
+          "gain": 1786.7825054235298,
+          "tail": 99.84098480797206
+        },
+        "scrambled": {
+          "early": 794.0534103325205,
+          "gain": 1901.4554683700578,
+          "tail": 167.87287787951118
+        }
+      },
+      "world": 346
+    },
+    {
+      "background": 1,
+      "hashes": {
+        "coarse.bin": "413c6f8f208f9b1096eece7d6a440223f6f43179c351997883df63064b5d33bf",
+        "learned.bin": "da593df098ec19fb54abc49c16199badfa0bbc3111b853a201d7ea5e87b5821c",
+        "mirror.bin": "da593df098ec19fb54abc49c16199badfa0bbc3111b853a201d7ea5e87b5821c",
+        "oracle.bin": "da593df098ec19fb54abc49c16199badfa0bbc3111b853a201d7ea5e87b5821c",
+        "pooled.bin": "bc1a68ec1194b29281c022040112f9c5175370391b02b02595c7b92f4a4e9d31",
+        "scrambled.bin": "da593df098ec19fb54abc49c16199badfa0bbc3111b853a201d7ea5e87b5821c",
+        "trace.tsv.gz": "1b3eea3347d6711503dfb0ded730e663a11c5232c6448bb9a65098d8aee72073"
+      },
+      "index": null,
+      "scores": {
+        "coarse": {
+          "early": 793.3080164086618,
+          "gain": 1853.4689813239697,
+          "tail": 116.57030178284845
+        },
+        "cold": {
+          "early": 0.0,
+          "gain": 0.0,
+          "tail": 0.0
+        },
+        "learned": {
+          "early": 793.5191950751323,
+          "gain": 1901.2466589079552,
+          "tail": 164.92681078755072
+        },
+        "mirror": {
+          "early": 793.5191950751323,
+          "gain": 1901.2466589079552,
+          "tail": 164.92681078755072
+        },
+        "oracle": {
+          "early": 793.5191950751323,
+          "gain": 1901.2466589079552,
+          "tail": 164.92681078755072
+        },
+        "pooled": {
+          "early": 773.8936168468646,
+          "gain": 1786.7825054235298,
+          "tail": 99.84098480797206
+        },
+        "scrambled": {
+          "early": 793.5191950751323,
+          "gain": 1901.2466589079552,
+          "tail": 164.92681078755072
+        }
+      },
+      "world": 346
+    },
+    {
+      "background": 0,
+      "hashes": {
+        "coarse.bin": "b7735d1d6e9ed488e75754bdfb6c15444a29330fa7ca600963aa01e191c5e725",
+        "learned.bin": "8e3e622e0a0dce7d7ead60b927876b847acf0123455f6536461c6d3507aa6360",
+        "mirror.bin": "8e3e622e0a0dce7d7ead60b927876b847acf0123455f6536461c6d3507aa6360",
+        "oracle.bin": "8e3e622e0a0dce7d7ead60b927876b847acf0123455f6536461c6d3507aa6360",
+        "pooled.bin": "09461c1770705c38c752cf2779385f2c2f5b6fd467528398f57b4c85d7556826",
+        "scrambled.bin": "8e3e622e0a0dce7d7ead60b927876b847acf0123455f6536461c6d3507aa6360",
+        "trace.tsv.gz": "f8d86b5cb2a1168302cadc8d392d59158e1c216f1502ab7e62cbad63a7ff9f3a"
+      },
+      "index": null,
+      "scores": {
+        "coarse": {
+          "early": 915.202706170593,
+          "gain": 2195.8280651318437,
+          "tail": 413.92090263282716
+        },
+        "cold": {
+          "early": 0.0,
+          "gain": 0.0,
+          "tail": 0.0
+        },
+        "learned": {
+          "early": 908.4200802119339,
+          "gain": 2198.981826286547,
+          "tail": 425.53966190968276
+        },
+        "mirror": {
+          "early": 908.4200802119339,
+          "gain": 2198.981826286547,
+          "tail": 425.53966190968276
+        },
+        "oracle": {
+          "early": 908.4200802119339,
+          "gain": 2198.981826286547,
+          "tail": 425.53966190968276
+        },
+        "pooled": {
+          "early": 923.4961585620794,
+          "gain": 2045.972788512651,
+          "tail": 254.51005191320087
+        },
+        "scrambled": {
+          "early": 908.4200802119339,
+          "gain": 2198.981826286547,
+          "tail": 425.53966190968276
+        }
+      },
+      "world": 347
+    },
+    {
+      "background": 1,
+      "hashes": {
+        "coarse.bin": "b7735d1d6e9ed488e75754bdfb6c15444a29330fa7ca600963aa01e191c5e725",
+        "learned.bin": "b1254db887314dc815f619ff4da8c76d78642462c4b166408cb23bc8efd26296",
+        "mirror.bin": "b1254db887314dc815f619ff4da8c76d78642462c4b166408cb23bc8efd26296",
+        "oracle.bin": "b1254db887314dc815f619ff4da8c76d78642462c4b166408cb23bc8efd26296",
+        "pooled.bin": "09461c1770705c38c752cf2779385f2c2f5b6fd467528398f57b4c85d7556826",
+        "scrambled.bin": "b1254db887314dc815f619ff4da8c76d78642462c4b166408cb23bc8efd26296",
+        "trace.tsv.gz": "9a6a4a4f074418f4ad5d837ea591f0b35cbc5f25e17634fae5e47914472a02d3"
+      },
+      "index": null,
+      "scores": {
+        "coarse": {
+          "early": 915.202706170593,
+          "gain": 2195.8280651318437,
+          "tail": 413.92090263282716
+        },
+        "cold": {
+          "early": 0.0,
+          "gain": 0.0,
+          "tail": 0.0
+        },
+        "learned": {
+          "early": 908.7662966790027,
+          "gain": 2202.7461272432456,
+          "tail": 428.3826857389952
+        },
+        "mirror": {
+          "early": 908.7662966790027,
+          "gain": 2202.7461272432456,
+          "tail": 428.3826857389952
+        },
+        "oracle": {
+          "early": 908.7662966790027,
+          "gain": 2202.7461272432456,
+          "tail": 428.3826857389952
+        },
+        "pooled": {
+          "early": 923.4961585620794,
+          "gain": 2045.972788512651,
+          "tail": 254.51005191320087
+        },
+        "scrambled": {
+          "early": 908.7662966790027,
+          "gain": 2202.7461272432456,
+          "tail": 428.3826857389952
+        }
+      },
+      "world": 347
+    },
+    {
+      "background": 0,
+      "hashes": {
+        "coarse.bin": "aa994a0f2805826b123b86a00890e94b769bffcc01c57e00953b7d87977520b2",
+        "learned.bin": "2f3be5ac2bdbc1d50d73ec0b7b3b72cb3283ad5451b2cac2caa4500e7f7813b6",
+        "mirror.bin": "99d6122d6a940a8ec2090ed6f99e241802fb786181e849479ea86187a448f7bd",
+        "oracle.bin": "c9a77ef5cf46fad147c04e095f2c5a3c1b1996d0b96ecd51c9b62f05c3870899",
+        "pooled.bin": "76d5ac62d319b597ed639e06d7dad04db4f3c66dbc8413e5d7aaec5fa32883ea",
+        "scrambled.bin": "aed49f20881a6212c58f0b87642495a6cea46f23eb23d62c819d0c172dae5ead",
+        "trace.tsv.gz": "776b48bc2b18df48eb914a0c8e0b1377e0025f2efef56c5161d4b71a7a724236"
+      },
+      "index": 1,
+      "scores": {
+        "coarse": {
+          "early": 789.3340624965264,
+          "gain": 1992.9541168314258,
+          "tail": 351.59625676502196
+        },
+        "cold": {
+          "early": 0.0,
+          "gain": 0.0,
+          "tail": 0.0
+        },
+        "learned": {
+          "early": 785.0322709948344,
+          "gain": 2011.7703655893017,
+          "tail": 375.637385440908
+        },
+        "mirror": {
+          "early": 785.0322709948344,
+          "gain": 2011.8416453541352,
+          "tail": 375.637385440908
+        },
+        "oracle": {
+          "early": 785.0322709948344,
+          "gain": 2011.7758623026657,
+          "tail": 375.642882154272
+        },
+        "pooled": {
+          "early": 778.2849394803676,
+          "gain": 1979.8700461906565,
+          "tail": 361.86435186478184
+        },
+        "scrambled": {
+          "early": 785.0322709948344,
+          "gain": 2011.8471420674991,
+          "tail": 375.642882154272
+        }
+      },
+      "world": 348
+    },
+    {
+      "background": 1,
+      "hashes": {
+        "coarse.bin": "aa994a0f2805826b123b86a00890e94b769bffcc01c57e00953b7d87977520b2",
+        "learned.bin": "52052ea11101eeca4f8cea0b035b891bf1bf1293fbe9b407934f31d1eb685e58",
+        "mirror.bin": "1154713ea9feb2d5bddcf65db26d81961011df6ac75bb0c90565a18ca45a4791",
+        "oracle.bin": "cc5b0bd55cbbcf20628313b81df3832c35ca9032e71ab347e1417a0d263129d4",
+        "pooled.bin": "76d5ac62d319b597ed639e06d7dad04db4f3c66dbc8413e5d7aaec5fa32883ea",
+        "scrambled.bin": "fc62a943964164c5a41428a6953c556c8905f3c0b47c38c0ad234aa0c9ad00ff",
+        "trace.tsv.gz": "fe99ea77730884aa510c3d9c17f8836e3861a4513c03e48cccad03abfa1e4055"
+      },
+      "index": 1,
+      "scores": {
+        "coarse": {
+          "early": 789.3340624965264,
+          "gain": 1992.9541168314258,
+          "tail": 351.59625676502196
+        },
+        "cold": {
+          "early": 0.0,
+          "gain": 0.0,
+          "tail": 0.0
+        },
+        "learned": {
+          "early": 786.1738021913736,
+          "gain": 2014.7350654558882,
+          "tail": 375.7572458951397
+        },
+        "mirror": {
+          "early": 786.1738021913736,
+          "gain": 2014.806345220723,
+          "tail": 375.7572458951397
+        },
+        "oracle": {
+          "early": 786.1738021913736,
+          "gain": 2014.7405621692492,
+          "tail": 375.76274260850073
+        },
+        "pooled": {
+          "early": 778.2849394803676,
+          "gain": 1979.8700461906565,
+          "tail": 361.86435186478184
+        },
+        "scrambled": {
+          "early": 786.1738021913736,
+          "gain": 2014.811841934084,
+          "tail": 375.76274260850073
+        }
+      },
+      "world": 348
+    },
+    {
+      "background": 0,
+      "hashes": {
+        "coarse.bin": "3ec4df2bcbba9840daf4dea62f9921280846257d6cb6c7a82431535e4f5b849c",
+        "learned.bin": "af0042e19b48505e7990fbd75fe7d8e1a8fe43c899658791094791693659da82",
+        "mirror.bin": "9fb8136ed327d5206e528eedd7e0b3619e1fb755d634475fa951c52e670e85ca",
+        "oracle.bin": "40814171df3f9f9d8e111202ed183915c09877f2f5ade0a01a665b42f71edf65",
+        "pooled.bin": "265b17ad3bcdc19b13378241008d77258240f8341cb36e3259964450dd3e167e",
+        "scrambled.bin": "b4383c3c15413f82c711be6f758dc32e336a4ea5a9f42a30f5ac2045fd39e56b",
+        "trace.tsv.gz": "22753a89d6dfe9ce07f07b72c377906a697c8f1da96fcfe93ae4a132fff2fdfb"
+      },
+      "index": 3,
+      "scores": {
+        "coarse": {
+          "early": 671.9313294075506,
+          "gain": 2201.8614598429444,
+          "tail": 547.7852698413355
+        },
+        "cold": {
+          "early": 0.0,
+          "gain": 0.0,
+          "tail": 0.0
+        },
+        "learned": {
+          "early": 670.823159873962,
+          "gain": 2244.630969555546,
+          "tail": 591.8024965526472
+        },
+        "mirror": {
+          "early": 670.8230404215844,
+          "gain": 2245.392470281746,
+          "tail": 592.5649316984257
+        },
+        "oracle": {
+          "early": 670.7169021436242,
+          "gain": 2246.2249818826863,
+          "tail": 594.1589422934856
+        },
+        "pooled": {
+          "early": 663.6527762480426,
+          "gain": 2055.224593897187,
+          "tail": 418.3558439471433
+        },
+        "scrambled": {
+          "early": 670.7167886732494,
+          "gain": 2246.9862273519666,
+          "tail": 594.9217484051712
+        }
+      },
+      "world": 349
+    },
+    {
+      "background": 1,
+      "hashes": {
+        "coarse.bin": "3ec4df2bcbba9840daf4dea62f9921280846257d6cb6c7a82431535e4f5b849c",
+        "learned.bin": "5c6dd9bf1b77a4a8079c8d1d2edc678c7282224ad8a0f1e886b96de16224e82d",
+        "mirror.bin": "4c4b2dc954c5b3767c81f5f36ea140f9ee516f945c6db276484826d2fb7322c0",
+        "oracle.bin": "3d00e45524cd9427f5629ed472b0bb336fc11d96ded84f644efab2e20c8c1640",
+        "pooled.bin": "265b17ad3bcdc19b13378241008d77258240f8341cb36e3259964450dd3e167e",
+        "scrambled.bin": "a2302d12fa00d13ef0bf3dd9c5c72246c139432b2df9d402c028887d8ef05e00",
+        "trace.tsv.gz": "d3a6fd3469c9c09cc688dfb7b1cfe87d310e747e1aa490df402c1d17a897bf46"
+      },
+      "index": 3,
+      "scores": {
+        "coarse": {
+          "early": 671.9313294075506,
+          "gain": 2201.8614598429444,
+          "tail": 547.7852698413355
+        },
+        "cold": {
+          "early": 0.0,
+          "gain": 0.0,
+          "tail": 0.0
+        },
+        "learned": {
+          "early": 671.0658798955083,
+          "gain": 2246.78742850465,
+          "tail": 592.2446778489466
+        },
+        "mirror": {
+          "early": 671.0657604431308,
+          "gain": 2247.5489292261277,
+          "tail": 593.0071129900075
+        },
+        "oracle": {
+          "early": 670.9596221651434,
+          "gain": 2248.3814408317776,
+          "tail": 594.6011235209937
+        },
+        "pooled": {
+          "early": 663.6527762480426,
+          "gain": 2055.224593897187,
+          "tail": 418.3558439471433
+        },
+        "scrambled": {
+          "early": 670.959508694768,
+          "gain": 2249.142686296343,
+          "tail": 595.3639296279673
+        }
+      },
+      "world": 349
+    },
+    {
+      "background": 0,
+      "hashes": {
+        "coarse.bin": "424b6a5fbdfc60d96743070cd95c561fdce8b7891519592de037829ec1179a9a",
+        "learned.bin": "8a1a49cfb8857e43832a6024ea41b3e9314b5149817868c295ba13bd0b3866e6",
+        "mirror.bin": "8a1a49cfb8857e43832a6024ea41b3e9314b5149817868c295ba13bd0b3866e6",
+        "oracle.bin": "8a1a49cfb8857e43832a6024ea41b3e9314b5149817868c295ba13bd0b3866e6",
+        "pooled.bin": "20836bbcf3ea458989109651b7fa38ddfdf4ce61f69ad14d25a30e04605d7f68",
+        "scrambled.bin": "8a1a49cfb8857e43832a6024ea41b3e9314b5149817868c295ba13bd0b3866e6",
+        "trace.tsv.gz": "3b2314770d9aff43da3fa80165a1c20ffa8ac13ffe0118733b3aced0b2a711ea"
+      },
+      "index": null,
+      "scores": {
+        "coarse": {
+          "early": 751.5551955113644,
+          "gain": 1790.6727465674765,
+          "tail": 164.52736301035952
+        },
+        "cold": {
+          "early": 0.0,
+          "gain": 0.0,
+          "tail": 0.0
+        },
+        "learned": {
+          "early": 748.4273085552737,
+          "gain": 1770.6061221107966,
+          "tail": 151.2232301554145
+        },
+        "mirror": {
+          "early": 748.4273085552737,
+          "gain": 1770.6061221107966,
+          "tail": 151.2232301554145
+        },
+        "oracle": {
+          "early": 748.4273085552737,
+          "gain": 1770.6061221107966,
+          "tail": 151.2232301554145
+        },
+        "pooled": {
+          "early": 756.1291916770442,
+          "gain": 1751.1677950251458,
+          "tail": 132.4150163233969
+        },
+        "scrambled": {
+          "early": 748.4273085552737,
+          "gain": 1770.6061221107966,
+          "tail": 151.2232301554145
+        }
+      },
+      "world": 350
+    },
+    {
+      "background": 1,
+      "hashes": {
+        "coarse.bin": "424b6a5fbdfc60d96743070cd95c561fdce8b7891519592de037829ec1179a9a",
+        "learned.bin": "1d1ab41be66b7a8ad8b6f26a1168817b323aeadf6f50feabae092141172f5756",
+        "mirror.bin": "1d1ab41be66b7a8ad8b6f26a1168817b323aeadf6f50feabae092141172f5756",
+        "oracle.bin": "1d1ab41be66b7a8ad8b6f26a1168817b323aeadf6f50feabae092141172f5756",
+        "pooled.bin": "20836bbcf3ea458989109651b7fa38ddfdf4ce61f69ad14d25a30e04605d7f68",
+        "scrambled.bin": "1d1ab41be66b7a8ad8b6f26a1168817b323aeadf6f50feabae092141172f5756",
+        "trace.tsv.gz": "fb29e07e2b5f4f9f9e387e478d3f1a94fd56776a95d7eff03aef4883f5100ae0"
+      },
+      "index": null,
+      "scores": {
+        "coarse": {
+          "early": 751.5551955113644,
+          "gain": 1790.6727465674765,
+          "tail": 164.52736301035952
+        },
+        "cold": {
+          "early": 0.0,
+          "gain": 0.0,
+          "tail": 0.0
+        },
+        "learned": {
+          "early": 748.084898915663,
+          "gain": 1771.2748698155192,
+          "tail": 153.06362470570548
+        },
+        "mirror": {
+          "early": 748.084898915663,
+          "gain": 1771.2748698155192,
+          "tail": 153.06362470570548
+        },
+        "oracle": {
+          "early": 748.084898915663,
+          "gain": 1771.2748698155192,
+          "tail": 153.06362470570548
+        },
+        "pooled": {
+          "early": 756.1291916770442,
+          "gain": 1751.1677950251458,
+          "tail": 132.4150163233969
+        },
+        "scrambled": {
+          "early": 748.084898915663,
+          "gain": 1771.2748698155192,
+          "tail": 153.06362470570548
+        }
+      },
+      "world": 350
+    },
+    {
+      "background": 0,
+      "hashes": {
+        "coarse.bin": "248317d0271096052e9a9a9f20cc9e96c71c6a680c0bdfa61bf6fee894c67bc8",
+        "learned.bin": "cf73d6a323f90bb1090532c82366c4fe0a2291904e25732c42ee77ce53a45599",
+        "mirror.bin": "2ddd617432e93f54ccab42cc5c4bef5dcf326bb283ed48bcbb7da78304b00922",
+        "oracle.bin": "e7349b76e5b429d50f9e28ce27f0603c4217c61517d898c8b5fd6e5375a71dad",
+        "pooled.bin": "bcf3829eb970b7c56151b331f6894f9e5b6d570df3acf04dab6978b4b9df3d87",
+        "scrambled.bin": "0006059fd225d00412732d2ea7763398e41a85ba3fa6ff3fa0be656754d804f0",
+        "trace.tsv.gz": "7e593a0ade1e5810d4d594708732cf55d0d1862539144015deee031c1ac02855"
+      },
+      "index": 1,
+      "scores": {
+        "coarse": {
+          "early": 411.9767069957411,
+          "gain": 1255.4158716893255,
+          "tail": 341.70002963453396
+        },
+        "cold": {
+          "early": 0.0,
+          "gain": 0.0,
+          "tail": 0.0
+        },
+        "learned": {
+          "early": 417.9296974247214,
+          "gain": 1257.6354814198921,
+          "tail": 333.49694230075545
+        },
+        "mirror": {
+          "early": 415.4312556889897,
+          "gain": 1270.8639639070004,
+          "tail": 349.7828044111244
+        },
+        "oracle": {
+          "early": 417.9296974247214,
+          "gain": 1258.720579736811,
+          "tail": 334.5820451797962
+        },
+        "pooled": {
+          "early": 421.0731544559588,
+          "gain": 1040.607768144229,
+          "tail": 116.13759964802682
+        },
+        "scrambled": {
+          "early": 415.4312556889897,
+          "gain": 1271.9634799207906,
+          "tail": 350.88764076370205
+        }
+      },
+      "world": 351
+    },
+    {
+      "background": 1,
+      "hashes": {
+        "coarse.bin": "248317d0271096052e9a9a9f20cc9e96c71c6a680c0bdfa61bf6fee894c67bc8",
+        "learned.bin": "cd5c424c8a2f5a999e34a0f48f7cf1cd3be11474e9fa4ec808bf9a83f5a24107",
+        "mirror.bin": "3d23f5d39ff4ba22a55f7aef9d428b79423ce1c952f5cd893078cb285fc11e64",
+        "oracle.bin": "01a15c6ca75ec77ed540e0652ec3f925f557beac7491ee743d64a1bf841d1d31",
+        "pooled.bin": "bcf3829eb970b7c56151b331f6894f9e5b6d570df3acf04dab6978b4b9df3d87",
+        "scrambled.bin": "6ccbcac2cbceec377b7aefeeb3c05498a7f802154a455e5770eb1b44fce6b6cb",
+        "trace.tsv.gz": "e98e529d8dc0992322475c42ed836bbc2eae376270d9e6e8ecb455d873db3956"
+      },
+      "index": 1,
+      "scores": {
+        "coarse": {
+          "early": 411.9767069957411,
+          "gain": 1255.4158716893255,
+          "tail": 341.70002963453396
+        },
+        "cold": {
+          "early": 0.0,
+          "gain": 0.0,
+          "tail": 0.0
+        },
+        "learned": {
+          "early": 416.8222769424325,
+          "gain": 1253.896988701741,
+          "tail": 333.6462214025498
+        },
+        "mirror": {
+          "early": 414.3238356977849,
+          "gain": 1267.1254711888469,
+          "tail": 349.93208339604485
+        },
+        "oracle": {
+          "early": 416.8222769424325,
+          "gain": 1254.982095053218,
+          "tail": 334.7313323161475
+        },
+        "pooled": {
+          "early": 421.0731544559588,
+          "gain": 1040.607768144229,
+          "tail": 116.13759964802682
+        },
+        "scrambled": {
+          "early": 414.3238356977849,
+          "gain": 1268.2249952371908,
+          "tail": 351.03692778317804
+        }
+      },
+      "world": 351
+    }
+  ]
+}
