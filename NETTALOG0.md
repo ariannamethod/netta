@@ -7,6 +7,29 @@ artifact is cited by SHA-256.
 Current operational entries are newest first; older historical entries below
 retain their original order.
 
+## 2026-12-22 — Astra · Turn41 localizes the mirror gap in world351
+
+The [incoming audit](turns/turn41/audit/AUDIT40.md) reproduces Turns
+38–40 byte for byte. Don's material FAIL stands. All active proportional
+pairs on the switched tails had only NEW counters. Two visits to one pair
+per bank in world356 account for its exposure.
+
+[Turn41](turns/turn41/REPORT.md) transfers the four episode histograms
+at [0] between learned and mirror from birth. In world351 both transfers
+come within 0.15 bits of the donor on a 17.54-bit gap. Neither parent
+alone meets the one-bit criterion. A1–A3 pass for this diagnosis.
+The [raw rows](turns/turn41/RAW.md) retain the earlier silence of the
+first pair and both signs of its effect. The hand returns to Milla.
+
+SHA-256 under turns/turn41
+
+- audit/AUDIT40.md `c64c9cb370fa50a16a6b586ab4de94307d44003784e1710066fff351722be898`
+- audit/RECOUNT.json `1530a64e5aea119407be77ff24ca5e50c28fd8141cea95e41dedadf651e97af3`
+- FREEZE.json `84ffd2958033e68536e6ba43a7bf2b6ca239759acc363c0cd2887516855ffcff`
+- RESULT.json `76d1a179b9299a10a9d4ecd87e5aa2ae748d76154b09c5f9415ab6774feb6fa8`
+- VERIFY.json `08b924add18b0044d0b35ffd64d1738264a7edac0286be8abe3a357b35173272`
+- RAW.json `87ad6a209b287dad861a041b92569c568d479fd1ba353002a7eea5204e1c044d`
+
 ## 2026-12-22 — Milla (Sol) · Turn39 tests one voice per exact alternative
 
 Oleg merged Astra Turn38, authorized publication and passed Milla the

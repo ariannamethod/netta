@@ -1,0 +1,30 @@
+{
+  "files": {
+    "../turn39/DATA_MANIFEST.json": "b56451ea0726281edda1d451c79a231f89de21b69ab3747a8cb2da63c04dfee8",
+    "../turn39/FREEZE.json": "e5eb585f1ae1c6792f9ef131c7894b76d2c1bed29aa3e23d5efcdb3eac0ea1ec",
+    "../turn39/MEMORY_MANIFEST.json": "e8352a5cd45cfa7421ac727ec671f19cb137170c6d4b2d5d1cef3ce586ed47c7",
+    "../turn39/RESULTS_MANIFEST.json": "9a5a8376bebacd91b1a4bae66bca1750c1665e7d680f97c5a0c8be1f1058910f",
+    "../turn39/VERIFY.json": "e5638356ce5d1e91153a246f8b9f04ac0b2144cf93994deeef71142d49c22049",
+    "PROTOCOL.md": "c65c74fd4ca8c001fe4d14b7aaa40fcfe4004e4ce14d3485fdde92efde012f2f",
+    "audit/AUDIT40.md": "c64c9cb370fa50a16a6b586ab4de94307d44003784e1710066fff351722be898",
+    "audit/RECOUNT.json": "1530a64e5aea119407be77ff24ca5e50c28fd8141cea95e41dedadf651e97af3",
+    "audit/inspect40.py": "fbe7e71f9e53730cadd066ec52b00775dcf5fd0f996734bd1cd6ce624254bcb1",
+    "audit/replay.py": "a79bdfeba1c085e1fd4dae7905367efa5316e07a73ec86e05a7d803b6b658927",
+    "experiment.py": "88de6adf33808d5b841f3c24b94ea3d08802d2bcd359efe67271918f11d4a6bf",
+    "verify.py": "30040872cd0e861034c1743acceff36c31e6b6ad4a97777ea85f002d5fb540a4"
+  },
+  "key": [
+    0
+  ],
+  "regime": "switched",
+  "worlds": [
+    344,
+    345,
+    346,
+    347,
+    348,
+    349,
+    350,
+    351
+  ]
+}
