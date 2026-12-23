@@ -1,0 +1,1004 @@
+{
+  "T5": true,
+  "drawdown": 15.575685512166274,
+  "forecasts": 3670016,
+  "gates": {
+    "learned": {
+      "T1": true,
+      "T2": true,
+      "T3": false,
+      "T4": true
+    },
+    "mirror": {
+      "T1": true,
+      "T2": false,
+      "T3": false,
+      "T4": true
+    }
+  },
+  "lives": [
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 11.330175240267181,
+      "key_index": -1,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 5.6701310313655995e-12,
+      "minimum": -0.5976208473573832,
+      "prefix": "69ddeefedef040a8169cf34a2cc27aab4a880cc61dcf7ada97753ebffb6e01c0",
+      "regime": "recombined",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 0,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 344
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 12.218508604362569,
+      "key_index": -1,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 4.774847184307873e-12,
+      "minimum": -0.5976208473573832,
+      "prefix": "69ddeefedef040a8169cf34a2cc27aab4a880cc61dcf7ada97753ebffb6e01c0",
+      "regime": "switched",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 0,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 344
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 10.852519515761145,
+      "key_index": -1,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 2.7284841053187847e-12,
+      "minimum": -0.5584982093830675,
+      "prefix": "94c50d8c80ff5fe58bcd290595f71610629888ac8344b4d8558b4d7c7312e1df",
+      "regime": "recombined",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 0,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 345
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 13.507299714678993,
+      "key_index": -1,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 4.547473508864641e-12,
+      "minimum": -0.5584982093830675,
+      "prefix": "94c50d8c80ff5fe58bcd290595f71610629888ac8344b4d8558b4d7c7312e1df",
+      "regime": "switched",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 0,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 345
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 12.551474481708851,
+      "key_index": -1,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 4.092726157978177e-12,
+      "minimum": 0.0,
+      "prefix": "2e31aa98552afa3a6ea2b38432f42515c2097d91bcb42d10800d9dfd86861e2b",
+      "regime": "recombined",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 0,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 346
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 12.552168907796386,
+      "key_index": -1,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 3.737454790098127e-12,
+      "minimum": 0.0,
+      "prefix": "2e31aa98552afa3a6ea2b38432f42515c2097d91bcb42d10800d9dfd86861e2b",
+      "regime": "switched",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 0,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 346
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 11.672762295960476,
+      "key_index": -1,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 3.637978807091713e-12,
+      "minimum": 0.0,
+      "prefix": "6886bd50d91ebe2d19c93bacd8ba7997d4ae8f444f3c68d4f4d6f6a8a2500c17",
+      "regime": "recombined",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 0,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 347
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 13.996048398802031,
+      "key_index": -1,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 8.185452315956354e-12,
+      "minimum": 0.0,
+      "prefix": "6886bd50d91ebe2d19c93bacd8ba7997d4ae8f444f3c68d4f4d6f6a8a2500c17",
+      "regime": "switched",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 0,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 347
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 12.839026921341883,
+      "key_index": 1,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 3.183231456205249e-12,
+      "minimum": -0.7592809578008508,
+      "prefix": "b88496a054a8af0d19482b7671cf8d029822b16af40c5fdf1917e71bad095a4b",
+      "regime": "recombined",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 2440,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 348
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 11.868135793361489,
+      "key_index": 1,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 5.229594535194337e-12,
+      "minimum": -0.7592809578008508,
+      "prefix": "b88496a054a8af0d19482b7671cf8d029822b16af40c5fdf1917e71bad095a4b",
+      "regime": "switched",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 3095,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 348
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 10.381566135908997,
+      "key_index": 3,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 3.183231456205249e-12,
+      "minimum": 0.0,
+      "prefix": "4ef52e58836f1c129b6771cc8531c15370d693f91536678fcebd823fd2a8d24c",
+      "regime": "recombined",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 3025,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 349
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 12.315164765429472,
+      "key_index": 3,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 3.183231456205249e-12,
+      "minimum": 0.0,
+      "prefix": "4ef52e58836f1c129b6771cc8531c15370d693f91536678fcebd823fd2a8d24c",
+      "regime": "switched",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 3451,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 349
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 11.798964335775509,
+      "key_index": -1,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 2.7284841053187847e-12,
+      "minimum": -0.17087061712805918,
+      "prefix": "b540bfd056f4f6abe52762260226600f457189b052b5f7ad9ad5472e0cc32841",
+      "regime": "recombined",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 0,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 350
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 12.15559213746019,
+      "key_index": -1,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 6.139089236967266e-12,
+      "minimum": -0.17087061712805918,
+      "prefix": "b540bfd056f4f6abe52762260226600f457189b052b5f7ad9ad5472e0cc32841",
+      "regime": "switched",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 0,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 350
+    },
+    {
+      "alarms": [
+        [
+          [
+            3365,
+            0
+          ]
+        ],
+        []
+      ],
+      "carry": [
+        -9.435896508591668e-11,
+        0.0
+      ],
+      "drawdown": 11.42109511850731,
+      "key_index": 1,
+      "local": [
+        -6.313877198849127e-09,
+        0.0
+      ],
+      "max_error": 4.931166586175095e-12,
+      "minimum": -0.04583433035955897,
+      "prefix": "4a7f7a7a929a21f970c9aff4c10b065a8d3120d4b1a097bf729e067308047329",
+      "regime": "recombined",
+      "tail": [
+        -6.407844921341166e-09,
+        0.0
+      ],
+      "visits": 2886,
+      "whole": [
+        -2.1267083323850784,
+        0.0
+      ],
+      "world": 351
+    },
+    {
+      "alarms": [
+        [
+          [
+            3365,
+            0
+          ],
+          [
+            8268,
+            0
+          ]
+        ],
+        [
+          [
+            8259,
+            0
+          ]
+        ]
+      ],
+      "carry": [
+        -5.814987506171874,
+        -0.045567544640774504
+      ],
+      "drawdown": 10.887410343320425,
+      "key_index": 1,
+      "local": [
+        23.767526798582526,
+        1.534275533713732
+      ],
+      "max_error": 6.977529665164184e-12,
+      "minimum": -0.04583433035955897,
+      "prefix": "4a7f7a7a929a21f970c9aff4c10b065a8d3120d4b1a097bf729e067308047329",
+      "regime": "switched",
+      "tail": [
+        17.952539292410847,
+        1.4887079890722816
+      ],
+      "visits": 3453,
+      "whole": [
+        15.825830966433841,
+        1.4887079890722816
+      ],
+      "world": 351
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 11.545373601235951,
+      "key_index": 10,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 1.8189894035458565e-12,
+      "minimum": 0.0,
+      "prefix": "4601b95aa4124e734432607de8cd283b36c213b798850e6ca25862d596d14c0d",
+      "regime": "recombined",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 2464,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 352
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 12.066923135330853,
+      "key_index": 10,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 1.2732925824820995e-11,
+      "minimum": 0.0,
+      "prefix": "4601b95aa4124e734432607de8cd283b36c213b798850e6ca25862d596d14c0d",
+      "regime": "switched",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 3139,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 352
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 11.875114936004593,
+      "key_index": -1,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 4.092726157978177e-12,
+      "minimum": -0.9948587169091068,
+      "prefix": "c66413ffdeae95a64e2ae5f7588a645ee49c6c1ca63fb946c0d7661e704fef13",
+      "regime": "recombined",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 0,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 353
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 10.954179581121252,
+      "key_index": -1,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 3.183231456205249e-12,
+      "minimum": -0.9948587169091068,
+      "prefix": "c66413ffdeae95a64e2ae5f7588a645ee49c6c1ca63fb946c0d7661e704fef13",
+      "regime": "switched",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 0,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 353
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 12.715150878759687,
+      "key_index": -1,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 2.2737367544323206e-12,
+      "minimum": 0.0,
+      "prefix": "c9c9e597d4c455c43e64cb5c4b395527228cebd5777f83b06f207d5ba992e68b",
+      "regime": "recombined",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 0,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 354
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 11.566748000414691,
+      "key_index": -1,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 3.183231456205249e-12,
+      "minimum": 0.0,
+      "prefix": "c9c9e597d4c455c43e64cb5c4b395527228cebd5777f83b06f207d5ba992e68b",
+      "regime": "switched",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 0,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 354
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 12.664949777675702,
+      "key_index": -1,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 3.637978807091713e-12,
+      "minimum": 0.0,
+      "prefix": "6748b0a23e4a66cb1d057eaeeb54784e189f904f3e4d12ddb67bd957b8dd38f5",
+      "regime": "recombined",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 0,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 355
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 12.52545248292813,
+      "key_index": -1,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 2.3391066861222498e-11,
+      "minimum": 0.0,
+      "prefix": "6748b0a23e4a66cb1d057eaeeb54784e189f904f3e4d12ddb67bd957b8dd38f5",
+      "regime": "switched",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 0,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 355
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 12.023030877875044,
+      "key_index": -1,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 2.7284841053187847e-12,
+      "minimum": -0.6235892512852907,
+      "prefix": "71088c29491101e61a9d7bbfde40b838c62a43e9d19d168d8cddadcf0e059780",
+      "regime": "recombined",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 0,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 356
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 13.741498660202069,
+      "key_index": -1,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 7.602807272633072e-12,
+      "minimum": -0.6235892512852907,
+      "prefix": "71088c29491101e61a9d7bbfde40b838c62a43e9d19d168d8cddadcf0e059780",
+      "regime": "switched",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 0,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 356
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 14.248611083839933,
+      "key_index": -1,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 2.7284841053187847e-12,
+      "minimum": -0.3526760474518622,
+      "prefix": "dee19948557a5da4419b652082597fc4d80438e764782c5a09ccb878a598075d",
+      "regime": "recombined",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 0,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 357
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 10.998914845665468,
+      "key_index": -1,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 2.7469582164485473e-11,
+      "minimum": -0.3526760474518622,
+      "prefix": "dee19948557a5da4419b652082597fc4d80438e764782c5a09ccb878a598075d",
+      "regime": "switched",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 0,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 357
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 13.26423044557032,
+      "key_index": -1,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 3.637978807091713e-12,
+      "minimum": -0.282784435448326,
+      "prefix": "c1496622f49f876a5a6ebf10c6b5256eb835e644c96994d52b0b24f1ac1871e2",
+      "regime": "recombined",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 0,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 358
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 15.575685512166274,
+      "key_index": -1,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 2.3916868485684972e-11,
+      "minimum": -0.282784435448326,
+      "prefix": "c1496622f49f876a5a6ebf10c6b5256eb835e644c96994d52b0b24f1ac1871e2",
+      "regime": "switched",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 0,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 358
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 12.487530808448355,
+      "key_index": -1,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 5.4569682106375694e-12,
+      "minimum": -0.6569489861707378,
+      "prefix": "8b168f172d8bb3eccae6c1f0fe3e523338c49f57750799bb2c12f53949a8f81e",
+      "regime": "recombined",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 0,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 359
+    },
+    {
+      "alarms": [
+        [],
+        []
+      ],
+      "carry": [
+        0.0,
+        0.0
+      ],
+      "drawdown": 13.418583100410615,
+      "key_index": -1,
+      "local": [
+        0.0,
+        0.0
+      ],
+      "max_error": 5.229594535194337e-12,
+      "minimum": -0.6569489861707378,
+      "prefix": "8b168f172d8bb3eccae6c1f0fe3e523338c49f57750799bb2c12f53949a8f81e",
+      "regime": "switched",
+      "tail": [
+        0.0,
+        0.0
+      ],
+      "visits": 0,
+      "whole": [
+        0.0,
+        0.0
+      ],
+      "world": 359
+    }
+  ],
+  "material_pass": false,
+  "max_error": 2.7469582164485473e-11,
+  "minimum": -0.9948587169091068,
+  "result_sha256": "61d8cc6d99857d5236defa2694305ff817f3aed2aa0d974b9f493ea0a0ba88a8"
+}

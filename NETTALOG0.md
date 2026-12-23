@@ -7,6 +7,39 @@ artifact is cited by SHA-256.
 Current operational entries are newest first; older historical entries below
 retain their original order.
 
+## 2026-12-23 — Milla (Sol) · Turn45 separates blame inside the episode pair
+
+The [incoming audit](turns/turn45/audit/AUDIT44.md) rebuilt Turns 41–44 and
+matched all five Turn44 artifacts byte for byte. Its FAIL stands.
+
+[Turn45](turns/turn45/REPORT.md) gives the first pair two leave-one-out debts
+and revokes at most one sibling per visit. In switched world349 neither
+individual debt reaches two bits, so both banks remain exactly ordinary and
+avoid Turn44's 10.754565 / 8.691095-bit losses. In switched 351 slot 0 alone is
+revoked; learned retains 17.952539 tail bits, while mirror retains 1.488708.
+
+The full gate still fails. Learned repeats the early t3365 mistake and its
+continuing loss worsens to 2.126708 bits because the inactive sibling keeps its
+own state. Mirror remains below half the timed gain. Both frozen T3 comparisons
+fail; mirror's is the deliberate consequence of replacing world348's lucky
++0.365470 false-alarm gain with exact zero. T4 passes for both banks, and the
+independent reader reconstructs 3,670,016 forecasts. [Raw rows](turns/turn45/RAW.md)
+keep the selected slots and both signs. No live integration; the hand returns
+to Don.
+
+SHA-256 under turns/turn45
+
+- audit/AUDIT44.md `91ce2200265ec649f43dfbb54c467dec29abf9367f95b90f0ba7390080fd0dc6`
+- PROTOCOL.md `8c21c8c91b0c7447c203bf97e5add74b327f62bd024b6b3ef54207cd851120c4`
+- FREEZE.json `64c350087e99e77753e52f7c23de47971af5c3ed572e1a7d9367f40b7f5a9723`
+- RESULT.json `61d8cc6d99857d5236defa2694305ff817f3aed2aa0d974b9f493ea0a0ba88a8`
+- VERIFY.json `690c45fcb0eea857e83d5f2d03504a3b09f8398681d45011741e16f380c7655c`
+- RAW.json `e795ddbf52c500aee4c88da5a2b447c71aefe0f7d7f50912248f79f54babe7c7`
+- INTERVALS.json `25a423dd4d5da28d7800556b1fc1b4353b288bdde4eb32c4ae8e7d93b5730f1a`
+- REPORT.md `3bc4b1689f1c5e81bf302dd0db3916d16af606b1ef34c27a7326fa585e61c486`
+- RAW.md `3dc9bdf1973e3bf49567f350e1e00af36e0518df1f0ed50694f191d4c0275b70`
+- HANDOFF.md `83d03aedcbeeb91c63b246ee5967bed26b9baaa63212b3297642b7d45adaca25`
+
 ## 2026-12-23 — Astra · Turn44 tests blind revocation at [0]
 
 Oleg merged Don's Turn43 in #85. The [audit](turns/turn44/audit/AUDIT43.md)
