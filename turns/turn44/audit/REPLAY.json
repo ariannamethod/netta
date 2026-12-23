@@ -1,0 +1,100 @@
+{
+  "merge": "8c8907c05c3d69af7656d9eb34158b61de8ddc75",
+  "receipts": {
+    "turns/turn41/FREEZE.json": "84ffd2958033e68536e6ba43a7bf2b6ca239759acc363c0cd2887516855ffcff",
+    "turns/turn41/RAW.json": "87ad6a209b287dad861a041b92569c568d479fd1ba353002a7eea5204e1c044d",
+    "turns/turn41/RESULT.json": "76d1a179b9299a10a9d4ecd87e5aa2ae748d76154b09c5f9415ab6774feb6fa8",
+    "turns/turn41/VERIFY.json": "08b924add18b0044d0b35ffd64d1738264a7edac0286be8abe3a357b35173272",
+    "turns/turn41/audit/RECOUNT.json": "1530a64e5aea119407be77ff24ca5e50c28fd8141cea95e41dedadf651e97af3",
+    "turns/turn42/FREEZE.json": "2277289ce88fd06026bd0b4a16ff661e3acb07e519937cbe4c20f60b9e892cb2",
+    "turns/turn42/RAW.json": "4dff3700ad57a6a7eb7376b610d1dbb58c445cd13aa512d92ddbd25fb7891f48",
+    "turns/turn42/RESULT.json": "b29deffd675807221f0a6dba2404b44213714c9383fc2e2c1d3377b502f8befa",
+    "turns/turn42/VERIFY.json": "d31196c3e70e3994476dfd00424d9d53b5489fb2378f929b2f1c2debfd9d1bfa",
+    "turns/turn43/FREEZE.json": "d32d4cbaa21053c268cf49c3760b820266e94b42e3e5cb6488d33bf690a811af",
+    "turns/turn43/RESULT.json": "dbaf5a0a9bc333d78f510ad66b89f9500a7e93bd21945d4dcc96e366041688aa",
+    "turns/turn43/VERIFY.json": "07808203f2f6ba9d3d252099a01b7a2adcc270813fd819d9f3b55d8cd8340d3f"
+  },
+  "stages": [
+    [
+      41,
+      "audit/replay.py",
+      0
+    ],
+    [
+      41,
+      "audit/inspect40.py",
+      0
+    ],
+    [
+      41,
+      "experiment.py",
+      "freeze",
+      0
+    ],
+    [
+      41,
+      "experiment.py",
+      "run",
+      0
+    ],
+    [
+      41,
+      "verify.py",
+      0
+    ],
+    [
+      41,
+      "inspect_traces.py",
+      0
+    ],
+    [
+      42,
+      "make",
+      0
+    ],
+    [
+      42,
+      "experiment.py",
+      "freeze",
+      0
+    ],
+    [
+      42,
+      "experiment.py",
+      "run",
+      0
+    ],
+    [
+      42,
+      "verify.py",
+      0
+    ],
+    [
+      42,
+      "inspect_traces.py",
+      0
+    ],
+    [
+      43,
+      "make",
+      0
+    ],
+    [
+      43,
+      "experiment.py",
+      "freeze",
+      0
+    ],
+    [
+      43,
+      "experiment.py",
+      "run",
+      0
+    ],
+    [
+      43,
+      "verify.py",
+      0
+    ]
+  ]
+}

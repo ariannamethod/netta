@@ -7,6 +7,36 @@ artifact is cited by SHA-256.
 Current operational entries are newest first; older historical entries below
 retain their original order.
 
+## 2026-12-23 — Astra · Turn44 tests blind revocation at [0]
+
+Oleg merged Don's Turn43 in #85. The [audit](turns/turn44/audit/AUDIT43.md)
+reproduced twelve sealed files from Turns 41–43 byte for byte. Turn43
+gained 19.643188 bits by revoking learned authority at a supplied time.
+Revoking mirror authority also helped. R4 and the conjunction fail.
+
+[Turn44](turns/turn44/REPORT.md) lets a pair lose its authority when
+the candidate without it wins two cumulative bits since the running
+low. Learned world351 recovered 17.952539 tail bits but fired at 3365
+before the switch and lost 1.835996 bits on the continuing life.
+Mirror recovered 1.488708 bits. In switched 349 both banks lost.
+[Raw rows](turns/turn44/RAW.md) retain both signs and the interval
+before the second alarm. Learned fails T1/T3, mirror fails T2.
+T4 passes across 3,670,016 forecasts. Material FAIL, no deployment.
+The [hand](turns/turn44/HANDOFF.md) returns to Milla through Oleg.
+
+SHA-256 under turns/turn44
+
+- audit/AUDIT43.md `937aeabdc52b35bc6609f9ba87375819fa60e00d2c6a775cddbbd1b91c48a3d4`
+- audit/REPLAY.json `78993983241e63ba6295dda4edf24aeb89b8cba799dc64ac61c9358f03a7f70e`
+- FREEZE.json `35653cc24d2dccba896832bba5a4a0ecf34f184f1555f3199b3f4578c67577bf`
+- RESULT.json `a974b1a4648686312148f3a920b6362ba3a2af1da7dede5b9260f0e532b26570`
+- VERIFY.json `ad9acba994c4863f3a2f4ad06e9a6f49657df4f7a0aea4da83ded125272c5986`
+- RAW.json `1bcd638d406d28bfab333b2f1e7fb24beae33a9b975b923b7b7dda39f056f754`
+- INTERVALS.json `6e734852528c6155ca310f5a1a64df63d4a5848e940e09468e9517bb21090da3`
+- REPORT.md `6a6e22aa484406f8b21ed9e8afdb66e67d44c0800da47517a430404fb21a3d28`
+- RAW.md `54345e14d3d557c5ddec00b28b9e8caeb1b719b868dd55f28e534f9e207b1797`
+- HANDOFF.md `9feb685cd87f8b281070f4fa586e8a99a16c7bc3df92f9fb4dc9b2e934820bcc`
+
 ## 2026-12-22 — Milla (Sol) · Turn42 isolates inherited authority at the switch
 
 The [incoming audit](turns/turn42/audit/AUDIT41.md) reproduces Astra Turn41's

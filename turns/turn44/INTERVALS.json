@@ -1,0 +1,356 @@
+[
+  {
+    "intervals": [
+      {
+        "bank": "learned",
+        "last": 8191,
+        "received": 0.0,
+        "start": 0
+      },
+      {
+        "bank": "mirror",
+        "last": 8191,
+        "received": 0.0,
+        "start": 0
+      },
+      {
+        "bank": "learned",
+        "last": 9692,
+        "received": 0.0,
+        "start": 8192
+      },
+      {
+        "bank": "mirror",
+        "last": 9692,
+        "received": 0.0,
+        "start": 8192
+      },
+      {
+        "bank": "learned",
+        "last": 9775,
+        "received": 0.3392296977176854,
+        "start": 9693
+      },
+      {
+        "bank": "mirror",
+        "last": 9775,
+        "received": 0.35476311435872443,
+        "start": 9693
+      },
+      {
+        "bank": "learned",
+        "last": 9821,
+        "received": 0.19638289671977782,
+        "start": 9776
+      },
+      {
+        "bank": "mirror",
+        "last": 9821,
+        "received": 0.3745789261683654,
+        "start": 9776
+      },
+      {
+        "bank": "learned",
+        "last": 16383,
+        "received": -0.47393056676186274,
+        "start": 9822
+      },
+      {
+        "bank": "mirror",
+        "last": 16383,
+        "received": -0.3638719506947913,
+        "start": 9822
+      }
+    ],
+    "regime": "recombined",
+    "world": 348
+  },
+  {
+    "intervals": [
+      {
+        "bank": "learned",
+        "last": 8191,
+        "received": 0.0,
+        "start": 0
+      },
+      {
+        "bank": "mirror",
+        "last": 8191,
+        "received": 0.0,
+        "start": 0
+      },
+      {
+        "bank": "learned",
+        "last": 16383,
+        "received": 0.0,
+        "start": 8192
+      },
+      {
+        "bank": "mirror",
+        "last": 16383,
+        "received": 0.0,
+        "start": 8192
+      }
+    ],
+    "regime": "switched",
+    "world": 348
+  },
+  {
+    "intervals": [
+      {
+        "bank": "learned",
+        "last": 8191,
+        "received": 0.0,
+        "start": 0
+      },
+      {
+        "bank": "mirror",
+        "last": 8191,
+        "received": 0.0,
+        "start": 0
+      },
+      {
+        "bank": "learned",
+        "last": 16383,
+        "received": 0.0,
+        "start": 8192
+      },
+      {
+        "bank": "mirror",
+        "last": 16383,
+        "received": 0.0,
+        "start": 8192
+      }
+    ],
+    "regime": "recombined",
+    "world": 349
+  },
+  {
+    "intervals": [
+      {
+        "bank": "learned",
+        "last": 8191,
+        "received": 0.0,
+        "start": 0
+      },
+      {
+        "bank": "mirror",
+        "last": 8191,
+        "received": 0.0,
+        "start": 0
+      },
+      {
+        "bank": "learned",
+        "last": 8332,
+        "received": 0.0,
+        "start": 8192
+      },
+      {
+        "bank": "mirror",
+        "last": 8332,
+        "received": 0.0,
+        "start": 8192
+      },
+      {
+        "bank": "mirror",
+        "last": 8566,
+        "received": -4.017994891816946,
+        "start": 8333
+      },
+      {
+        "bank": "learned",
+        "last": 8825,
+        "received": -9.90303514906363,
+        "start": 8333
+      },
+      {
+        "bank": "mirror",
+        "last": 8859,
+        "received": -4.550495484767492,
+        "start": 8567
+      },
+      {
+        "bank": "learned",
+        "last": 9886,
+        "received": -5.642134653757718,
+        "start": 8826
+      },
+      {
+        "bank": "mirror",
+        "last": 9886,
+        "received": -4.622923238662175,
+        "start": 8860
+      },
+      {
+        "bank": "learned",
+        "last": 10157,
+        "received": -1.4449510854447403,
+        "start": 9887
+      },
+      {
+        "bank": "mirror",
+        "last": 10157,
+        "received": -1.468658547875331,
+        "start": 9887
+      },
+      {
+        "bank": "learned",
+        "last": 16383,
+        "received": 6.235555423971924,
+        "start": 10158
+      },
+      {
+        "bank": "mirror",
+        "last": 16383,
+        "received": 5.968977441147969,
+        "start": 10158
+      }
+    ],
+    "regime": "switched",
+    "world": 349
+  },
+  {
+    "intervals": [
+      {
+        "bank": "learned",
+        "last": 3365,
+        "received": 0.0,
+        "start": 0
+      },
+      {
+        "bank": "learned",
+        "last": 8191,
+        "received": -1.8359957476197606,
+        "start": 3366
+      },
+      {
+        "bank": "mirror",
+        "last": 8191,
+        "received": 0.0,
+        "start": 0
+      },
+      {
+        "bank": "learned",
+        "last": 16383,
+        "received": -6.408236163935044e-09,
+        "start": 8192
+      },
+      {
+        "bank": "mirror",
+        "last": 16383,
+        "received": 0.0,
+        "start": 8192
+      }
+    ],
+    "regime": "recombined",
+    "world": 351
+  },
+  {
+    "intervals": [
+      {
+        "bank": "learned",
+        "last": 3365,
+        "received": 0.0,
+        "start": 0
+      },
+      {
+        "bank": "learned",
+        "last": 8191,
+        "received": -1.8359957476197606,
+        "start": 3366
+      },
+      {
+        "bank": "mirror",
+        "last": 8191,
+        "received": 0.0,
+        "start": 0
+      },
+      {
+        "bank": "mirror",
+        "last": 8259,
+        "received": 0.0,
+        "start": 8192
+      },
+      {
+        "bank": "learned",
+        "last": 8268,
+        "received": 2.4072727127233406e-06,
+        "start": 8192
+      },
+      {
+        "bank": "learned",
+        "last": 16383,
+        "received": 17.95253688513796,
+        "start": 8269
+      },
+      {
+        "bank": "mirror",
+        "last": 16383,
+        "received": 1.4887079890729575,
+        "start": 8260
+      }
+    ],
+    "regime": "switched",
+    "world": 351
+  },
+  {
+    "intervals": [
+      {
+        "bank": "learned",
+        "last": 8191,
+        "received": 0.0,
+        "start": 0
+      },
+      {
+        "bank": "mirror",
+        "last": 8191,
+        "received": 0.0,
+        "start": 0
+      },
+      {
+        "bank": "learned",
+        "last": 16383,
+        "received": 0.0,
+        "start": 8192
+      },
+      {
+        "bank": "mirror",
+        "last": 16383,
+        "received": 0.0,
+        "start": 8192
+      }
+    ],
+    "regime": "recombined",
+    "world": 352
+  },
+  {
+    "intervals": [
+      {
+        "bank": "learned",
+        "last": 8191,
+        "received": 0.0,
+        "start": 0
+      },
+      {
+        "bank": "mirror",
+        "last": 8191,
+        "received": 0.0,
+        "start": 0
+      },
+      {
+        "bank": "learned",
+        "last": 16383,
+        "received": 0.0,
+        "start": 8192
+      },
+      {
+        "bank": "mirror",
+        "last": 16383,
+        "received": 0.0,
+        "start": 8192
+      }
+    ],
+    "regime": "switched",
+    "world": 352
+  }
+]
