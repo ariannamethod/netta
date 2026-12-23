@@ -1,0 +1,6 @@
+/episode
+/.build/
+/.replay/
+/__pycache__/
+/verify.stdout
+/verify.stderr
