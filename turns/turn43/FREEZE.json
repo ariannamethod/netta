@@ -1,0 +1,66 @@
+{
+  "arms": [
+    "learned",
+    "learned_zeroed",
+    "mirror",
+    "mirror_zeroed",
+    "coarse",
+    "pooled",
+    "cold"
+  ],
+  "files": {
+    ".build/turn38_core.c": "4d678b85523b0860953ffaeb03bae18de5fb3c5146510f361aeaf81053731439",
+    ".build/turn42_core.c": "999f3fad3ea98e4e0f79b928125574652d27f434fd3fe7e268753a6c843b7c23",
+    "Makefile": "254504735fb91ddfb63170c16d966905ec10b0be6f31ebacca218578d523ea79",
+    "PROTOCOL.md": "f737dd6ef983f6bdb3460015a2fa81f3a41e619166da2cc9847a1da858c74504",
+    "audit/AUDIT42.md": "a976f51be474d9f92b0395c0b17448b7e083887464765434a6081da9fc8a8c0e",
+    "episode": "cf42dae766df14e288ce68c04eab35cad0497f7a9ba0c880c43579b1b9aae82e",
+    "experiment.py": "ec4ad8c83e87f8d9f34430c7f2e3cb969cc6f3a556e1c10bc32fb95496419f63",
+    "revoke_wealth.c": "ea756e8b511291b59efee1e08cf74c6e2f5d2b2fa53cf029563aa69fb3f696b6",
+    "verify.py": "45448199a67bc499d27732cb0b90455402b7f4806d11d28cb6df001282e81906"
+  },
+  "gap_quote": 17.5399854824,
+  "inputs": {
+    "/Users/ataeff/arianna-codex/repos/netta-sol-turn39-20261222/turns/turn39/DATA_MANIFEST.json": "b56451ea0726281edda1d451c79a231f89de21b69ab3747a8cb2da63c04dfee8",
+    "/Users/ataeff/arianna-codex/repos/netta-sol-turn39-20261222/turns/turn39/FREEZE.json": "e5eb585f1ae1c6792f9ef131c7894b76d2c1bed29aa3e23d5efcdb3eac0ea1ec",
+    "/Users/ataeff/arianna-codex/repos/netta-sol-turn39-20261222/turns/turn39/MEMORY_MANIFEST.json": "e8352a5cd45cfa7421ac727ec671f19cb137170c6d4b2d5d1cef3ce586ed47c7",
+    "/Users/ataeff/arianna-codex/repos/netta-sol-turn39-20261222/turns/turn39/RESULT.json": "e679eb6d5e2f5ebe6227816a74956ab18494dd689648fb36969e5dcc59a59ebd",
+    "/Users/ataeff/arianna-codex/repos/netta-sol-turn39-20261222/turns/turn39/RESULTS_MANIFEST.json": "9a5a8376bebacd91b1a4bae66bca1750c1665e7d680f97c5a0c8be1f1058910f",
+    "/Users/ataeff/arianna-codex/repos/netta-sol-turn39-20261222/turns/turn39/VERIFY.json": "e5638356ce5d1e91153a246f8b9f04ac0b2144cf93994deeef71142d49c22049",
+    "/Users/ataeff/arianna-codex/repos/netta-sol-turn39-20261222/turns/turn39/data/world351/CUTS.json": "3ee673a2037990a547006d7aac5118342497c1b2a9fb9ae0fd2c46a12ef85395",
+    "/Users/ataeff/arianna-codex/repos/netta-sol-turn39-20261222/turns/turn39/data/world351/LABELS.json": "c9f1ac96113aa4e278cc9af63c1adbee1ed0c7aa9fe177a84602af4ea55cc158",
+    "/Users/ataeff/arianna-codex/repos/netta-sol-turn39-20261222/turns/turn39/data/world351/switched.bin": "e6672f6de57950f05e6acb995ddd06c27c7011462ea5a976d0fad83ba938f20c",
+    "/Users/ataeff/arianna-codex/repos/netta-sol-turn39-20261222/turns/turn39/memory/world351/BOOKS.json": "a97a22ed3acdff633339389302d32efb5b26096ff7d1977d411ec3bbb66826ac",
+    "/Users/ataeff/arianna-codex/repos/netta-sol-turn39-20261222/turns/turn39/memory/world351/coarse.bin": "248317d0271096052e9a9a9f20cc9e96c71c6a680c0bdfa61bf6fee894c67bc8",
+    "/Users/ataeff/arianna-codex/repos/netta-sol-turn39-20261222/turns/turn39/memory/world351/learned.bin": "cf73d6a323f90bb1090532c82366c4fe0a2291904e25732c42ee77ce53a45599",
+    "/Users/ataeff/arianna-codex/repos/netta-sol-turn39-20261222/turns/turn39/memory/world351/mirror.bin": "6ccbcac2cbceec377b7aefeeb3c05498a7f802154a455e5770eb1b44fce6b6cb",
+    "/Users/ataeff/arianna-codex/repos/netta-sol-turn39-20261222/turns/turn39/memory/world351/pooled.bin": "bcf3829eb970b7c56151b331f6894f9e5b6d570df3acf04dab6978b4b9df3d87",
+    "/Users/ataeff/arianna-codex/repos/netta-sol-turn39-20261222/turns/turn39/results/world351/switched.tsv.gz": "571f809f4d7f6df3695b260001f966f7ee529f8c1fc3c267e106edb92e8b83e2"
+  },
+  "key": [
+    0
+  ],
+  "parent": "d72b93e4ffbf963d6ceca3a5e9590276deb09f62",
+  "siblings": {
+    "turns/turn42/FREEZE.json": "2277289ce88fd06026bd0b4a16ff661e3acb07e519937cbe4c20f60b9e892cb2",
+    "turns/turn42/FREEZE_PATH_REPAIR.json": "83438bcfc180c2ceb1279729352c32359cb37bc9730cfb4fe6f6704c350dcb22",
+    "turns/turn42/RAW.json": "4dff3700ad57a6a7eb7376b610d1dbb58c445cd13aa512d92ddbd25fb7891f48",
+    "turns/turn42/READER_REPAIR.json": "a2f0ec4f301d3890cf468e06f97157872f5121ec60618bdd829ee44be56637fb",
+    "turns/turn42/RESULT.json": "b29deffd675807221f0a6dba2404b44213714c9383fc2e2c1d3377b502f8befa",
+    "turns/turn42/VERIFY.json": "d31196c3e70e3994476dfd00424d9d53b5489fb2378f929b2f1c2debfd9d1bfa",
+    "turns/turn42/switch_wealth.c": "09a8668a962dc323f0b67b9478b4e56a356b6f9445a451c3aad28d91fe8534c4"
+  },
+  "snapshot_quote": [
+    23.281314703463753,
+    -3.662495787127173,
+    5.410420460244154,
+    -0.2579351647891119
+  ],
+  "switch": 8192,
+  "target": 1,
+  "transfers": [
+    15.873933717225555,
+    15.338645542406084
+  ],
+  "world": 351
+}

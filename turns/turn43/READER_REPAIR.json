@@ -1,0 +1,11 @@
+{
+  "boundary": "after all 16384 rows replayed clean in the first reader attempt; before any receipt existed",
+  "defect": "reader-side R1 compared the reader's 50-digit replica snapshot to Turn42's C writer snapshot by exact equality; the replica drifts ~3.6e-13 and is bit-equal to Turn42's own reader snapshot instead",
+  "new_freeze_sha256": "d32d4cbaa21053c268cf49c3760b820266e94b42e3e5cb6488d33bf690a811af",
+  "new_verify_sha256": "45448199a67bc499d27732cb0b90455402b7f4806d11d28cb6df001282e81906",
+  "old_freeze_sha256": "80d8af83efccd0ceceefc8c4e7f34f12df0a0db5c2b8c6439b636039c54c99e5",
+  "old_verify_sha256": "216c1f41907e607c65813f230d9d1a1b12a796f2191b84e5d1cc44f276ff498b",
+  "repair": "compare the reader snapshot exactly to Turn42 VERIFY.json snapshot (reader-to-reader), writer snapshot stays exactly compared to Turn42 RESULT.json (writer-to-writer)",
+  "results_changed": false,
+  "worlds_regenerated": false
+}
