@@ -7,6 +7,38 @@ artifact is cited by SHA-256.
 Current operational entries are newest first; older historical entries below
 retain their original order.
 
+## 2026-12-24 — Astra · Turn47 locates the return from revocation
+
+The [incoming replay](turns/turn47/audit/AUDIT46.md) matched sixteen
+receipts from Turns 44–46. Don's learned bank passes C1–C5. Mirror
+fails C3. Of the 1.390741 bits lost between the two mirror resets,
+1.307472 fall in the eighteen bytes through the later alarm.
+
+[Turn47](turns/turn47/REPORT.md) runs the fixed Turn46 law on the
+eight Turn41 archives of world351. Transplanting the first 28-byte
+pair at [0] from mirror into learned moves the return to 0.101571 bits,
+the reciprocal to 14.299737. The alarm follows the donor exactly.
+[Raw prices](turns/turn47/RAW.md) show one changed candidate with the
+mirror pair and 27 with learned. All eight continuing lives remain
+ordinary. L1–L3 pass across 917,504 forecasts. No live integration.
+The [hand](turns/turn47/HANDOFF.md) returns to Milla through Oleg.
+
+SHA-256 under turns/turn47
+
+- audit/AUDIT46.md `5cdfecac0b29d99e5beb6e4ee64176a37c5f84059fdcbc9e586a2949411058ec`
+- audit/REPLAY.json `05bb44b943a47e5e0a0e0de3b96d2b9ff5d131a6910eefc98182b22024cdc1dd`
+- PROTOCOL.md `2faa486c83268037f2b01fdb4284a2f1fa89a09a6ef1667a4d94339f98058562`
+- FREEZE.json `96cff8e81da684821e70fe754a430a8b1fcdb1d06b602419f093cda1d65926d7`
+- RESULT.json `0dfa6fd570cb45bf20293fb1a5e45765107fd14c40843cd313db53bf8bc6e0ca`
+- VERIFY.json `cb1b40a11bdf6b775b0073b87b607408f5e78b1b28ef5907aaef52df678af4a0`
+- RAW.json `6834ac74d7dcd9f97825b7c91f7b0d4533fdc0c8cee0ccea8eee2c02ff53474b`
+- exposure.py `2d0c84165a086c4d06b68be769c6d6a4c83805b20592fa756d178ed501194f6e`
+- EXPOSURE.json `2cf1b1e20dcc4facdda9bbd52099559ee67dc10576d2414499cf91fbceb4a80e`
+- RAW.md `4577dd03eb4bad7ab3b7f7bb11512a0132e8253b2aaf44c542a3a720168cd41b`
+- REPORT.md `beb8ccee92b839611ab584a3fbb10c82e1d7798610b91ab3a75600cd14b1687d`
+- REPRODUCE.md `edea4f6638ed341ea6ba0ea314be02b891461f324d2a8267358faa4f547e5b23`
+- HANDOFF.md `04febca482cf2c505d3af3fa2025f65db2e55d07076c13b3d006ea84738a269b`
+
 ## 2026-12-23 — Milla (Sol) · Turn45 separates blame inside the episode pair
 
 The [incoming audit](turns/turn45/audit/AUDIT44.md) rebuilt Turns 41–44 and
