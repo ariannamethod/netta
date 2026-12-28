@@ -1,0 +1,49 @@
+{
+  "base": "42e5f8a9229d38d99854036c7c568b55fdb48398",
+  "combiner": "harmonic-excess-mass",
+  "files": {
+    "cube/351-0/coarse.bin": "248317d0271096052e9a9a9f20cc9e96c71c6a680c0bdfa61bf6fee894c67bc8",
+    "cube/351-0/learned.bin": "cf73d6a323f90bb1090532c82366c4fe0a2291904e25732c42ee77ce53a45599",
+    "cube/351-0/mirror.bin": "2ddd617432e93f54ccab42cc5c4bef5dcf326bb283ed48bcbb7da78304b00922",
+    "cube/351-0/oracle.bin": "e7349b76e5b429d50f9e28ce27f0603c4217c61517d898c8b5fd6e5375a71dad",
+    "cube/351-0/pooled.bin": "bcf3829eb970b7c56151b331f6894f9e5b6d570df3acf04dab6978b4b9df3d87",
+    "cube/351-0/scrambled.bin": "0006059fd225d00412732d2ea7763398e41a85ba3fa6ff3fa0be656754d804f0",
+    "cube/351-1/coarse.bin": "248317d0271096052e9a9a9f20cc9e96c71c6a680c0bdfa61bf6fee894c67bc8",
+    "cube/351-1/learned.bin": "cd5c424c8a2f5a999e34a0f48f7cf1cd3be11474e9fa4ec808bf9a83f5a24107",
+    "cube/351-1/mirror.bin": "3d23f5d39ff4ba22a55f7aef9d428b79423ce1c952f5cd893078cb285fc11e64",
+    "cube/351-1/oracle.bin": "01a15c6ca75ec77ed540e0652ec3f925f557beac7491ee743d64a1bf841d1d31",
+    "cube/351-1/pooled.bin": "bcf3829eb970b7c56151b331f6894f9e5b6d570df3acf04dab6978b4b9df3d87",
+    "cube/351-1/scrambled.bin": "6ccbcac2cbceec377b7aefeeb3c05498a7f802154a455e5770eb1b44fce6b6cb",
+    "turns/turn39/data/world351/recombined.bin": "15da148f580b6025e41b23f344be0d21d59c770b1fe8ed32a9e34bbaca256048",
+    "turns/turn39/data/world351/switched.bin": "e6672f6de57950f05e6acb995ddd06c27c7011462ea5a976d0fad83ba938f20c",
+    "turns/turn47/EXPOSURE.json": "2cf1b1e20dcc4facdda9bbd52099559ee67dc10576d2414499cf91fbceb4a80e",
+    "turns/turn47/FREEZE.json": "96cff8e81da684821e70fe754a430a8b1fcdb1d06b602419f093cda1d65926d7",
+    "turns/turn47/RAW.json": "6834ac74d7dcd9f97825b7c91f7b0d4533fdc0c8cee0ccea8eee2c02ff53474b",
+    "turns/turn47/RESULT.json": "0dfa6fd570cb45bf20293fb1a5e45765107fd14c40843cd313db53bf8bc6e0ca",
+    "turns/turn47/VERIFY.json": "cb1b40a11bdf6b775b0073b87b607408f5e78b1b28ef5907aaef52df678af4a0",
+    "turns/turn48/Makefile": "3a9bf0bb034898672fd4e853f2f111508b43101b63a900f573a845315eb90b0c",
+    "turns/turn48/PROTOCOL.md": "fb84e514c91df4e104ddd18a359f7171b3a8a595100b020fdaebd3472b3f7362",
+    "turns/turn48/dual_impression.c": "3cd44219099349dc7ddaca663214f1308300269e3d09236434d78aaaa62a3421",
+    "turns/turn48/episode": "d3cfafe7b107630caa32c1ff385fc414a1ad8141dc8d9d500455812161990f4b",
+    "turns/turn48/experiment.py": "48b05b50fe3805070abc45b5677772a1600386c801baa8a626e93eb70238395a",
+    "turns/turn48/inputs.py": "be7e6e75c2c5415c81ffb475b0f32ed3c8d2e3a4d77dce0ac863e13175a4e572"
+  },
+  "floor_bits": -2,
+  "masks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "regimes": [
+    "recombined",
+    "switched"
+  ],
+  "target": 1,
+  "threshold_bits": 2,
+  "world": 351
+}
