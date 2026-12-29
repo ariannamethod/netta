@@ -1,0 +1,462 @@
+[
+  {
+    "blocked": 5,
+    "changed_candidates": 0,
+    "control_changes": 0,
+    "events": [],
+    "first_block": {
+      "byte": 92,
+      "fast": 2.298658780299946,
+      "origin": 173,
+      "retained": -0.06152595810931416,
+      "slot": 0,
+      "slow": 1.1550866778169349,
+      "t": 3365
+    },
+    "first_prices": [],
+    "later_bits": 0.0,
+    "mask": 0,
+    "regime": "recombined",
+    "until_bits": 0.0
+  },
+  {
+    "blocked": 0,
+    "changed_candidates": 0,
+    "control_changes": 0,
+    "events": [],
+    "first_block": null,
+    "first_prices": [],
+    "later_bits": 0.0,
+    "mask": 1,
+    "regime": "recombined",
+    "until_bits": 0.0
+  },
+  {
+    "blocked": 9,
+    "changed_candidates": 0,
+    "control_changes": 0,
+    "events": [
+      {
+        "byte": 103,
+        "fast": 5.446486004705418,
+        "origin": 173,
+        "retained": -0.23325948977031885,
+        "slot": 0,
+        "slow": 3.4464860047054184,
+        "t": 8290
+      }
+    ],
+    "first_block": {
+      "byte": 92,
+      "fast": 2.298658780299946,
+      "origin": 173,
+      "retained": -0.06152595810931416,
+      "slot": 0,
+      "slow": 1.1550866778169349,
+      "t": 3365
+    },
+    "first_prices": [],
+    "later_bits": 0.0,
+    "mask": 0,
+    "regime": "switched",
+    "until_bits": 0.0
+  },
+  {
+    "blocked": 0,
+    "changed_candidates": 3,
+    "control_changes": 602,
+    "events": [
+      {
+        "byte": 111,
+        "fast": 2.0111155604510547,
+        "origin": 173,
+        "retained": 0.059502271122623185,
+        "slot": 0,
+        "slow": 1.5409648154891489,
+        "t": 8259
+      }
+    ],
+    "first_block": null,
+    "first_prices": [
+      [
+        8268,
+        198,
+        -2.6248469647200943,
+        -2.426700316182218
+      ],
+      [
+        8269,
+        198,
+        -2.2693060062988346,
+        -2.2685714614905788
+      ],
+      [
+        8270,
+        247,
+        -5.947639112692792,
+        -5.950244129513241
+      ],
+      [
+        8271,
+        247,
+        -4.763465574630822,
+        -4.763451195039404
+      ],
+      [
+        8274,
+        247,
+        -2.548041944742051,
+        -2.34882039219488
+      ]
+    ],
+    "later_bits": 0.08894047623093615,
+    "mask": 1,
+    "regime": "switched",
+    "until_bits": 1.3074783568057993
+  },
+  {
+    "blocked": 5,
+    "changed_candidates": 0,
+    "control_changes": 0,
+    "events": [],
+    "first_block": {
+      "byte": 92,
+      "fast": 2.298658780299946,
+      "origin": 173,
+      "retained": -0.06152595810931416,
+      "slot": 0,
+      "slow": 1.1550866778169349,
+      "t": 3365
+    },
+    "first_prices": [],
+    "later_bits": 0.0,
+    "mask": 2,
+    "regime": "recombined",
+    "until_bits": 0.0
+  },
+  {
+    "blocked": 0,
+    "changed_candidates": 0,
+    "control_changes": 0,
+    "events": [],
+    "first_block": null,
+    "first_prices": [],
+    "later_bits": 0.0,
+    "mask": 3,
+    "regime": "recombined",
+    "until_bits": 0.0
+  },
+  {
+    "blocked": 9,
+    "changed_candidates": 0,
+    "control_changes": 0,
+    "events": [
+      {
+        "byte": 103,
+        "fast": 5.496895530881181,
+        "origin": 173,
+        "retained": -0.23325948977031885,
+        "slot": 0,
+        "slow": 3.496895530881181,
+        "t": 8290
+      }
+    ],
+    "first_block": {
+      "byte": 92,
+      "fast": 2.298658780299946,
+      "origin": 173,
+      "retained": -0.06152595810931416,
+      "slot": 0,
+      "slow": 1.1550866778169349,
+      "t": 3365
+    },
+    "first_prices": [],
+    "later_bits": 0.0,
+    "mask": 2,
+    "regime": "switched",
+    "until_bits": 0.0
+  },
+  {
+    "blocked": 0,
+    "changed_candidates": 3,
+    "control_changes": 578,
+    "events": [
+      {
+        "byte": 111,
+        "fast": 2.0111155604510547,
+        "origin": 173,
+        "retained": 0.059502271122623185,
+        "slot": 0,
+        "slow": 1.5453057335490659,
+        "t": 8259
+      }
+    ],
+    "first_block": null,
+    "first_prices": [
+      [
+        8268,
+        198,
+        -2.6243852052416154,
+        -2.4251880508658124
+      ],
+      [
+        8269,
+        198,
+        -2.2693041741071047,
+        -2.2685662356605887
+      ],
+      [
+        8270,
+        247,
+        -5.947645606245627,
+        -5.950262674695605
+      ],
+      [
+        8271,
+        247,
+        -4.763465538818756,
+        -4.763451092578126
+      ],
+      [
+        8274,
+        247,
+        -2.5448525128413566,
+        -2.3421140882073814
+      ]
+    ],
+    "later_bits": 0.08618278177235483,
+    "mask": 3,
+    "regime": "switched",
+    "until_bits": 1.304558311438846
+  },
+  {
+    "blocked": 5,
+    "changed_candidates": 0,
+    "control_changes": 0,
+    "events": [],
+    "first_block": {
+      "byte": 92,
+      "fast": 2.298658780299946,
+      "origin": 173,
+      "retained": -0.06152595810931416,
+      "slot": 0,
+      "slow": 1.1550866778169349,
+      "t": 3365
+    },
+    "first_prices": [],
+    "later_bits": 0.0,
+    "mask": 4,
+    "regime": "recombined",
+    "until_bits": 0.0
+  },
+  {
+    "blocked": 0,
+    "changed_candidates": 0,
+    "control_changes": 0,
+    "events": [],
+    "first_block": null,
+    "first_prices": [],
+    "later_bits": 0.0,
+    "mask": 5,
+    "regime": "recombined",
+    "until_bits": 0.0
+  },
+  {
+    "blocked": 9,
+    "changed_candidates": 0,
+    "control_changes": 0,
+    "events": [
+      {
+        "byte": 103,
+        "fast": 5.446486004705418,
+        "origin": 173,
+        "retained": -0.23325948977031885,
+        "slot": 0,
+        "slow": 3.4464860047054184,
+        "t": 8290
+      }
+    ],
+    "first_block": {
+      "byte": 92,
+      "fast": 2.298658780299946,
+      "origin": 173,
+      "retained": -0.06152595810931416,
+      "slot": 0,
+      "slow": 1.1550866778169349,
+      "t": 3365
+    },
+    "first_prices": [],
+    "later_bits": 0.0,
+    "mask": 4,
+    "regime": "switched",
+    "until_bits": 0.0
+  },
+  {
+    "blocked": 0,
+    "changed_candidates": 3,
+    "control_changes": 583,
+    "events": [
+      {
+        "byte": 111,
+        "fast": 2.0111155604510547,
+        "origin": 173,
+        "retained": 0.059502271122623185,
+        "slot": 0,
+        "slow": 1.5409648154891489,
+        "t": 8259
+      }
+    ],
+    "first_block": null,
+    "first_prices": [
+      [
+        8268,
+        198,
+        -2.624147209993163,
+        -2.42593899587932
+      ],
+      [
+        8269,
+        198,
+        -2.2708513632559955,
+        -2.270145221200538
+      ],
+      [
+        8270,
+        247,
+        -5.9483733472905,
+        -5.950885334512668
+      ],
+      [
+        8271,
+        247,
+        -4.7635934878055055,
+        -4.763579924495567
+      ],
+      [
+        8274,
+        247,
+        -2.549421995889346,
+        -2.3497582978884157
+      ]
+    ],
+    "later_bits": 0.08593980566782111,
+    "mask": 5,
+    "regime": "switched",
+    "until_bits": 1.310479027368947
+  },
+  {
+    "blocked": 5,
+    "changed_candidates": 0,
+    "control_changes": 0,
+    "events": [],
+    "first_block": {
+      "byte": 92,
+      "fast": 2.298658780299946,
+      "origin": 173,
+      "retained": -0.06152595810931416,
+      "slot": 0,
+      "slow": 1.1550866778169349,
+      "t": 3365
+    },
+    "first_prices": [],
+    "later_bits": 0.0,
+    "mask": 6,
+    "regime": "recombined",
+    "until_bits": 0.0
+  },
+  {
+    "blocked": 0,
+    "changed_candidates": 0,
+    "control_changes": 0,
+    "events": [],
+    "first_block": null,
+    "first_prices": [],
+    "later_bits": 0.0,
+    "mask": 7,
+    "regime": "recombined",
+    "until_bits": 0.0
+  },
+  {
+    "blocked": 9,
+    "changed_candidates": 0,
+    "control_changes": 0,
+    "events": [
+      {
+        "byte": 103,
+        "fast": 5.496895530881181,
+        "origin": 173,
+        "retained": -0.23325948977031885,
+        "slot": 0,
+        "slow": 3.496895530881181,
+        "t": 8290
+      }
+    ],
+    "first_block": {
+      "byte": 92,
+      "fast": 2.298658780299946,
+      "origin": 173,
+      "retained": -0.06152595810931416,
+      "slot": 0,
+      "slow": 1.1550866778169349,
+      "t": 3365
+    },
+    "first_prices": [],
+    "later_bits": 0.0,
+    "mask": 6,
+    "regime": "switched",
+    "until_bits": 0.0
+  },
+  {
+    "blocked": 0,
+    "changed_candidates": 3,
+    "control_changes": 499,
+    "events": [
+      {
+        "byte": 111,
+        "fast": 2.0111155604510547,
+        "origin": 173,
+        "retained": 0.059502271122623185,
+        "slot": 0,
+        "slow": 1.5453057335490659,
+        "t": 8259
+      }
+    ],
+    "first_block": null,
+    "first_prices": [
+      [
+        8268,
+        198,
+        -2.6236852969860007,
+        -2.424426292459196
+      ],
+      [
+        8269,
+        198,
+        -2.2708496018522144,
+        -2.270140197604597
+      ],
+      [
+        8270,
+        247,
+        -5.9483796092923855,
+        -5.9509032164200875
+      ],
+      [
+        8271,
+        247,
+        -4.763593454023432,
+        -4.76357982785916
+      ],
+      [
+        8274,
+        247,
+        -2.5462269003543185,
+        -2.3430426849686166
+      ]
+    ],
+    "later_bits": 0.08326952810244692,
+    "mask": 7,
+    "regime": "switched",
+    "until_bits": 1.3074715651087523
+  }
+]

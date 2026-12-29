@@ -1,0 +1,13 @@
+{
+  "boundary": "After the single C batch, before VERIFY.json",
+  "defect": "At t8268 on 0-switched the retained mirror debt was 0.009287761319447085 in C and 0 in the reader. NEW at t8266 and t8267 lifted reset h0 from 0 to 5.418842458082551e-16 by binary64 rounding. The high precision reader kept exact zero, changing the h>0 branch.",
+  "files": {
+    "FREEZE.json": "a5de69d356c7f68bd29a7173d16f2b283a3edd6d40de5b3e59ba0affe47bf31c",
+    "RESULT.json": "0688fb7c08aaf05421e2da0dc3611b9ce7de0b45cad697773101cab401570e9a",
+    "reader_repair.py": "0a369d01d32da6cda748c5a91cbc47ddb2b3fd3323c54fc2576996cafdf5a353",
+    "verify.py": "14784eebfa7a97bae408cce78510f9801b05d293f178e12d8e052413c2508663"
+  },
+  "repair": "Recreate the C arithmetic order for neutral equal-price detail updates from independent prices. Check against the original decimal update to the frozen tolerance. Keep all sign tests, gates, writer, traces and original reader unchanged.",
+  "results_changed": false,
+  "worlds_regenerated": false
+}

@@ -1,0 +1,230 @@
+{
+  "commit": "663e88757cf4d3e05536a83002b7feb0b8878934",
+  "rows": [
+    {
+      "alarms": [],
+      "at": null,
+      "better": 0,
+      "changes": 0,
+      "end": 0.0,
+      "mask": 0,
+      "peak": 0.0,
+      "regime": "recombined",
+      "ticks": 0,
+      "visits": 0,
+      "worse": 0
+    },
+    {
+      "alarms": [],
+      "at": null,
+      "better": 0,
+      "changes": 0,
+      "end": 0.0,
+      "mask": 1,
+      "peak": 0.0,
+      "regime": "recombined",
+      "ticks": 0,
+      "visits": 0,
+      "worse": 0
+    },
+    {
+      "alarms": [
+        8290
+      ],
+      "at": 11800,
+      "better": 449,
+      "changes": 1421,
+      "end": 0.28284547424634576,
+      "mask": 0,
+      "peak": 0.2993990311329271,
+      "regime": "switched",
+      "ticks": 8093,
+      "visits": 1919,
+      "worse": 972
+    },
+    {
+      "alarms": [
+        8277
+      ],
+      "at": 11800,
+      "better": 449,
+      "changes": 1422,
+      "end": 0.014796083296674478,
+      "mask": 1,
+      "peak": 0.019444616757798627,
+      "regime": "switched",
+      "ticks": 8106,
+      "visits": 1920,
+      "worse": 973
+    },
+    {
+      "alarms": [],
+      "at": null,
+      "better": 0,
+      "changes": 0,
+      "end": 0.0,
+      "mask": 2,
+      "peak": 0.0,
+      "regime": "recombined",
+      "ticks": 0,
+      "visits": 0,
+      "worse": 0
+    },
+    {
+      "alarms": [],
+      "at": null,
+      "better": 0,
+      "changes": 0,
+      "end": 0.0,
+      "mask": 3,
+      "peak": 0.0,
+      "regime": "recombined",
+      "ticks": 0,
+      "visits": 0,
+      "worse": 0
+    },
+    {
+      "alarms": [
+        8290
+      ],
+      "at": 11800,
+      "better": 449,
+      "changes": 1421,
+      "end": 0.24169417419493566,
+      "mask": 2,
+      "peak": 0.2556996483425329,
+      "regime": "switched",
+      "ticks": 8093,
+      "visits": 1919,
+      "worse": 972
+    },
+    {
+      "alarms": [
+        8277
+      ],
+      "at": 11800,
+      "better": 449,
+      "changes": 1422,
+      "end": 0.005370655803982771,
+      "mask": 3,
+      "peak": 0.009514637326788922,
+      "regime": "switched",
+      "ticks": 8106,
+      "visits": 1920,
+      "worse": 973
+    },
+    {
+      "alarms": [],
+      "at": null,
+      "better": 0,
+      "changes": 0,
+      "end": 0.0,
+      "mask": 4,
+      "peak": 0.0,
+      "regime": "recombined",
+      "ticks": 0,
+      "visits": 0,
+      "worse": 0
+    },
+    {
+      "alarms": [],
+      "at": null,
+      "better": 0,
+      "changes": 0,
+      "end": 0.0,
+      "mask": 5,
+      "peak": 0.0,
+      "regime": "recombined",
+      "ticks": 0,
+      "visits": 0,
+      "worse": 0
+    },
+    {
+      "alarms": [
+        8290
+      ],
+      "at": 11800,
+      "better": 449,
+      "changes": 1421,
+      "end": 0.28284547424634576,
+      "mask": 4,
+      "peak": 0.2993990311329271,
+      "regime": "switched",
+      "ticks": 8093,
+      "visits": 1919,
+      "worse": 972
+    },
+    {
+      "alarms": [
+        8277
+      ],
+      "at": 11800,
+      "better": 449,
+      "changes": 1422,
+      "end": 0.014796083296674478,
+      "mask": 5,
+      "peak": 0.019444616757798627,
+      "regime": "switched",
+      "ticks": 8106,
+      "visits": 1920,
+      "worse": 973
+    },
+    {
+      "alarms": [],
+      "at": null,
+      "better": 0,
+      "changes": 0,
+      "end": 0.0,
+      "mask": 6,
+      "peak": 0.0,
+      "regime": "recombined",
+      "ticks": 0,
+      "visits": 0,
+      "worse": 0
+    },
+    {
+      "alarms": [],
+      "at": null,
+      "better": 0,
+      "changes": 0,
+      "end": 0.0,
+      "mask": 7,
+      "peak": 0.0,
+      "regime": "recombined",
+      "ticks": 0,
+      "visits": 0,
+      "worse": 0
+    },
+    {
+      "alarms": [
+        8290
+      ],
+      "at": 11800,
+      "better": 449,
+      "changes": 1421,
+      "end": 0.24169417419493566,
+      "mask": 6,
+      "peak": 0.2556996483425329,
+      "regime": "switched",
+      "ticks": 8093,
+      "visits": 1919,
+      "worse": 972
+    },
+    {
+      "alarms": [
+        8277
+      ],
+      "at": 11800,
+      "better": 449,
+      "changes": 1422,
+      "end": 0.005370655803982771,
+      "mask": 7,
+      "peak": 0.009514637326788922,
+      "regime": "switched",
+      "ticks": 8106,
+      "visits": 1920,
+      "worse": 973
+    }
+  ],
+  "verify": "085cff9809b33b3768a0d070e7e12a3659639f45bc7f688929ee828312ac53be"
+}
