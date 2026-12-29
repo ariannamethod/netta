@@ -1,0 +1,11 @@
+{
+  "forecasts": 688128,
+  "gates": {
+    "S1": true,
+    "S2": true,
+    "S3": true
+  },
+  "material_pass": true,
+  "max_error": 3.637978807091713e-12,
+  "result_sha256": "f4fcc8459101989671f96297a95434bd3889437f521ee22669a4f49f8d572ad3"
+}

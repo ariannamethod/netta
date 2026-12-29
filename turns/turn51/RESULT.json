@@ -1,0 +1,237 @@
+{
+  "freeze": "88bd8bd3a98def641a4e07baf9652ee37ba23acc13c59579e82c90e2d6c9b3f3",
+  "gates": {
+    "S1": true,
+    "S2": true
+  },
+  "lives": [
+    {
+      "banks": [
+        {
+          "bank": "learned",
+          "better": 0,
+          "blocked": 0,
+          "changed_candidates": 0,
+          "events": [],
+          "first_block": null,
+          "first_change": null,
+          "identical": true,
+          "off_address_received_changes": 0,
+          "tail": 0.0,
+          "whole": 0.0,
+          "worse": 0
+        },
+        {
+          "bank": "mirror",
+          "better": 0,
+          "blocked": 0,
+          "changed_candidates": 0,
+          "events": [],
+          "first_block": null,
+          "first_change": null,
+          "identical": true,
+          "off_address_received_changes": 0,
+          "tail": 0.0,
+          "whole": 0.0,
+          "worse": 0
+        }
+      ],
+      "prefix": "ce5bdbd5b98220f2ce9c733a350b5394ec287e12969bb72736835aab20008061",
+      "regime": "recombined",
+      "target": 1,
+      "trace": "55c32e45b70ce5f9633b321613e70e0905a4e87f6277bdf11cb6197d5b832a02",
+      "visits": 2440,
+      "world": 348
+    },
+    {
+      "banks": [
+        {
+          "bank": "learned",
+          "better": 0,
+          "blocked": 0,
+          "changed_candidates": 0,
+          "events": [],
+          "first_block": null,
+          "first_change": null,
+          "identical": true,
+          "off_address_received_changes": 0,
+          "tail": 0.0,
+          "whole": 0.0,
+          "worse": 0
+        },
+        {
+          "bank": "mirror",
+          "better": 0,
+          "blocked": 0,
+          "changed_candidates": 0,
+          "events": [],
+          "first_block": null,
+          "first_change": null,
+          "identical": true,
+          "off_address_received_changes": 0,
+          "tail": 0.0,
+          "whole": 0.0,
+          "worse": 0
+        }
+      ],
+      "prefix": "ce5bdbd5b98220f2ce9c733a350b5394ec287e12969bb72736835aab20008061",
+      "regime": "switched",
+      "target": 1,
+      "trace": "b1bc67864beedc41e133957bb893dffc2aac9a71c01a81de9bd19e61ca37cfd4",
+      "visits": 3095,
+      "world": 348
+    },
+    {
+      "banks": [
+        {
+          "bank": "learned",
+          "better": 0,
+          "blocked": 0,
+          "changed_candidates": 0,
+          "events": [],
+          "first_block": null,
+          "first_change": null,
+          "identical": true,
+          "off_address_received_changes": 0,
+          "tail": 0.0,
+          "whole": 0.0,
+          "worse": 0
+        },
+        {
+          "bank": "mirror",
+          "better": 0,
+          "blocked": 0,
+          "changed_candidates": 0,
+          "events": [],
+          "first_block": null,
+          "first_change": null,
+          "identical": true,
+          "off_address_received_changes": 0,
+          "tail": 0.0,
+          "whole": 0.0,
+          "worse": 0
+        }
+      ],
+      "prefix": "75fa74909770be26a61dc40e18e2f1245e763e98ae40253847fa85673ec7068e",
+      "regime": "recombined",
+      "target": 3,
+      "trace": "5e7ece57063effa4380aebd17e8176e19554f3e7cb0ef62f57898abac3b8c104",
+      "visits": 3025,
+      "world": 349
+    },
+    {
+      "banks": [
+        {
+          "bank": "learned",
+          "better": 0,
+          "blocked": 0,
+          "changed_candidates": 0,
+          "events": [],
+          "first_block": null,
+          "first_change": null,
+          "identical": true,
+          "off_address_received_changes": 0,
+          "tail": 0.0,
+          "whole": 0.0,
+          "worse": 0
+        },
+        {
+          "bank": "mirror",
+          "better": 0,
+          "blocked": 0,
+          "changed_candidates": 0,
+          "events": [],
+          "first_block": null,
+          "first_change": null,
+          "identical": true,
+          "off_address_received_changes": 0,
+          "tail": 0.0,
+          "whole": 0.0,
+          "worse": 0
+        }
+      ],
+      "prefix": "75fa74909770be26a61dc40e18e2f1245e763e98ae40253847fa85673ec7068e",
+      "regime": "switched",
+      "target": 3,
+      "trace": "53aa043ee06d6517a33a71c5fff08cb873a262428c62af17855d0081790b6d1a",
+      "visits": 3451,
+      "world": 349
+    },
+    {
+      "banks": [
+        {
+          "bank": "learned",
+          "better": 0,
+          "blocked": 0,
+          "changed_candidates": 0,
+          "events": [],
+          "first_block": null,
+          "first_change": null,
+          "identical": true,
+          "off_address_received_changes": 0,
+          "tail": 0.0,
+          "whole": 0.0,
+          "worse": 0
+        },
+        {
+          "bank": "mirror",
+          "better": 0,
+          "blocked": 0,
+          "changed_candidates": 0,
+          "events": [],
+          "first_block": null,
+          "first_change": null,
+          "identical": true,
+          "off_address_received_changes": 0,
+          "tail": 0.0,
+          "whole": 0.0,
+          "worse": 0
+        }
+      ],
+      "prefix": "ae2e61f8a349d89485ade32430ac63534d402a0f73f84f7e18bf117a8bcda8ed",
+      "regime": "recombined",
+      "target": 10,
+      "trace": "40d96c998e1e410245edacfec1ec728025649adf17c3787e26ebba7e12dc9e5b",
+      "visits": 2464,
+      "world": 352
+    },
+    {
+      "banks": [
+        {
+          "bank": "learned",
+          "better": 0,
+          "blocked": 0,
+          "changed_candidates": 0,
+          "events": [],
+          "first_block": null,
+          "first_change": null,
+          "identical": true,
+          "off_address_received_changes": 0,
+          "tail": 0.0,
+          "whole": 0.0,
+          "worse": 0
+        },
+        {
+          "bank": "mirror",
+          "better": 0,
+          "blocked": 0,
+          "changed_candidates": 0,
+          "events": [],
+          "first_block": null,
+          "first_change": null,
+          "identical": true,
+          "off_address_received_changes": 0,
+          "tail": 0.0,
+          "whole": 0.0,
+          "worse": 0
+        }
+      ],
+      "prefix": "ae2e61f8a349d89485ade32430ac63534d402a0f73f84f7e18bf117a8bcda8ed",
+      "regime": "switched",
+      "target": 10,
+      "trace": "54279e718e2918028f5f74a1d0930e02ae3c2cac26b0f8d09a856d932e0ee0ce",
+      "visits": 3139,
+      "world": 352
+    }
+  ]
+}
